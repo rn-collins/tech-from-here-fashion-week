@@ -33,8 +33,15 @@ export function hawaiiToday(now = new Date()) {
   return new Intl.DateTimeFormat('en-CA', { timeZone: TIME_ZONE, year: 'numeric', month: '2-digit', day: '2-digit' }).format(now);
 }
 
-export function isReleased(entry, today) {
-  return entry.hold === false && typeof entry.releasedAt === 'string' && DATE_PATTERN.test(entry.releasedAt) && entry.releasedAt <= today;
+// RN Collins release pause (RN, Oct 30, 2026): no page opens on its own until every RN Collins content package is
+// complete. While on is true, only the ids in live (the pieces live on pausedOn) can be released, whatever their
+// dates or holds say. releases.json is untouched. To undo, set on: false.
+export const RELEASE_PAUSE = Object.freeze({ on: true, pausedOn: '2026-11-01', by: 'RN Oct 30', live: Object.freeze([]) });
+export const NO_PAUSE = Object.freeze({ on: false, live: [] });
+
+export function isReleased(entry, today, pause = RELEASE_PAUSE) {
+  const open = entry.hold === false && typeof entry.releasedAt === 'string' && DATE_PATTERN.test(entry.releasedAt) && entry.releasedAt <= today;
+  return open && (!pause.on || pause.live.includes(entry.id));
 }
 
 // Everything a piece owns in the source tree, derived from its id.

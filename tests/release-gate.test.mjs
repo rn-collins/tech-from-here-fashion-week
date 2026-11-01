@@ -2,16 +2,24 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
-import { isReleased, loadReleases, editionFor, ownedPatterns, CITIES, root } from '../scripts/release-gate.mjs';
+import { isReleased, RELEASE_PAUSE, NO_PAUSE, loadReleases, editionFor, ownedPatterns, CITIES, root } from '../scripts/release-gate.mjs';
 
 test('a piece is released only on or after its Hawaii date and only without a hold', () => {
   const today = '2026-10-13';
-  assert.equal(isReleased({ releasedAt: '2026-10-13', hold: false }, today), true);
-  assert.equal(isReleased({ releasedAt: '2026-10-01', hold: false }, today), true);
-  assert.equal(isReleased({ releasedAt: '2026-10-14', hold: false }, today), false);
-  assert.equal(isReleased({ releasedAt: '2026-10-01', hold: true }, today), false);
-  assert.equal(isReleased({ releasedAt: '', hold: false }, today), false);
-  assert.equal(isReleased({ releasedAt: 'soon', hold: false }, today), false);
+  assert.equal(isReleased({ releasedAt: '2026-10-13', hold: false }, today, NO_PAUSE), true);
+  assert.equal(isReleased({ releasedAt: '2026-10-01', hold: false }, today, NO_PAUSE), true);
+  assert.equal(isReleased({ releasedAt: '2026-10-14', hold: false }, today, NO_PAUSE), false);
+  assert.equal(isReleased({ releasedAt: '2026-10-01', hold: true }, today, NO_PAUSE), false);
+  assert.equal(isReleased({ releasedAt: '', hold: false }, today, NO_PAUSE), false);
+  assert.equal(isReleased({ releasedAt: 'soon', hold: false }, today, NO_PAUSE), false);
+});
+
+test('the RN Collins release pause opens only the pieces live on the pause day', () => {
+  const pause = { on: true, live: ['tfh-fw/london-day-1'] };
+  assert.equal(isReleased({ id: 'tfh-fw/london-day-1', releasedAt: '2026-10-01', hold: false }, '2026-12-01', pause), true);
+  assert.equal(isReleased({ id: 'tfh-fw/london-day-2', releasedAt: '2026-10-01', hold: false }, '2026-12-01', pause), false);
+  assert.equal(isReleased({ id: 'tfh-fw/london-day-1', releasedAt: '2026-10-01', hold: true }, '2026-12-01', pause), false);
+  for (const id of RELEASE_PAUSE.live) assert.ok(loadReleases().some(p => p.id === id), id);
 });
 
 test('releases.json has one valid entry for each of the 49 editions', () => {

@@ -60,3 +60,11 @@ The public site is the gallery in `dist/`, built by `scripts/build-gallery.mjs` 
 To release an edition, set its `releasedAt` and `hold: false`, and add its post URLs. `scripts/verify-gallery.mjs` fails the build if any held piece, or any file outside the allowed set, reaches `dist/`.
 
 The `Daily release` workflow runs at 00:10 Hawaii time. When an edition reaches its date, it commits `data/release-state.json`, and Vercel rebuilds from that push.
+
+## RN Collins release pause (RN, Oct 30, 2026)
+
+No gallery page opens on its own until every RN Collins content package is complete. `RELEASE_PAUSE` in
+`scripts/release-gate.mjs` is on: while it is, only the ids in its `live` list (the pieces live on Nov 1, 2026, which
+is none) can be released, whatever `data/releases.json` says, so a push, a manual run of the daily release workflow
+or a later date cannot open a page. `data/releases.json` and its dates are unchanged (all 49 editions are held).
+To undo, set `on: false` in `RELEASE_PAUSE` and push; the normal date-and-hold rule then applies again.
