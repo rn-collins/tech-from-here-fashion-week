@@ -18,19 +18,19 @@ Protected invitations, films, backstage photography and organizer interfaces rem
 2. **mechanism** — /assets/evidence/shanghai-day-5.svg
    - Crop: detail crop 3; preserve labels and footer credit
    - Caption: Ontimeshow’s official archive describes showroom encounters among brands, buyers and industry participants; its reproduced journalism remains separately attributed.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Shanghai day 5, The showroom makes an order city; mechanism view.
 
 3. **operator** — /assets/evidence/shanghai-day-5.svg
    - Crop: full diagram; preserve labels and footer credit
    - Caption: Public pages do not disclose private buyer identities, prices, order volumes, conversion, sell-through, contracts or downstream retail systems.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Shanghai day 5, The showroom makes an order city; operator view.
 
 4. **record** — /assets/evidence/shanghai-day-5.svg
    - Crop: detail crop 2; preserve labels and footer credit
    - Caption: The official 2026 schedule lists MODE, Ontimeshow and multiple showrooms alongside runway presentations, making trade infrastructure part of the week’s public interface.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Shanghai day 5, The showroom makes an order city; record view.
 
 5. **counterpoint** — /assets/media/shanghai-fashion-week.jpg
@@ -42,13 +42,13 @@ Protected invitations, films, backstage photography and organizer interfaces rem
 6. **future test** — /assets/evidence/shanghai-day-5.svg
    - Crop: detail crop 1; preserve labels and footer credit
    - Caption: Public pages do not disclose private buyer identities, prices, order volumes, conversion, sell-through, contracts or downstream retail systems.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Shanghai day 5, The showroom makes an order city; future test view.
 
 7. **rights boundary** — /assets/evidence/shanghai-day-5.svg
    - Crop: full diagram; preserve labels and footer credit
    - Caption: The official 2026 schedule lists MODE, Ontimeshow and multiple showrooms alongside runway presentations, making trade infrastructure part of the week’s public interface.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Shanghai day 5, The showroom makes an order city; rights boundary view.
 
 8. **closing question** — /assets/media/shanghai-fashion-week.jpg
@@ -68,19 +68,19 @@ Protected invitations, films, backstage photography and organizer interfaces rem
 2. **rights boundary** — /assets/evidence/shanghai-day-5.svg
    - Crop: alternate detail crop; preserve labels and footer credit
    - Caption: Ontimeshow’s official archive describes showroom encounters among brands, buyers and industry participants; its reproduced journalism remains separately attributed.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Shanghai day 5, The showroom makes an order city; mechanism view.
 
 3. **future test** — /assets/evidence/shanghai-day-5.svg
    - Crop: alternate wide crop; preserve labels and footer credit
    - Caption: The official 2026 schedule lists MODE, Ontimeshow and multiple showrooms alongside runway presentations, making trade infrastructure part of the week’s public interface.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Shanghai day 5, The showroom makes an order city; operator view.
 
 4. **counterpoint** — /assets/evidence/shanghai-day-5.svg
    - Crop: alternate detail crop; preserve labels and footer credit
    - Caption: Public pages do not disclose private buyer identities, prices, order volumes, conversion, sell-through, contracts or downstream retail systems.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Shanghai day 5, The showroom makes an order city; record view.
 
 5. **record** — /assets/media/shanghai-fashion-week.jpg
@@ -92,13 +92,13 @@ Protected invitations, films, backstage photography and organizer interfaces rem
 6. **operator** — /assets/evidence/shanghai-day-5.svg
    - Crop: alternate detail crop; preserve labels and footer credit
    - Caption: The official 2026 schedule lists MODE, Ontimeshow and multiple showrooms alongside runway presentations, making trade infrastructure part of the week’s public interface.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Shanghai day 5, The showroom makes an order city; future test view.
 
 7. **mechanism** — /assets/evidence/shanghai-day-5.svg
    - Crop: alternate wide crop; preserve labels and footer credit
    - Caption: Public pages do not disclose private buyer identities, prices, order volumes, conversion, sell-through, contracts or downstream retail systems.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Shanghai day 5, The showroom makes an order city; rights boundary view.
 
 8. **threshold** — /assets/media/shanghai-fashion-week.jpg
@@ -114,14 +114,14 @@ Protected invitations, films, backstage photography and organizer interfaces rem
   - Credit: 406618197yang · CC BY 4.0
 - **12–24s** — Animate only line reveals and state changes in the original evidence diagram.
   - On screen: Now: Ontimeshow’s official archive describes showroom encounters among brands, buyers and industry participants; its reproduced journalism remains separately attributed.
-  - Credit: Graphic © Rayven-Nikkita Collins; sources in claim ledger
+  - Credit: Graphic © RN Collins; sources in claim ledger
 - **24–36s** — Animate only line reveals and state changes in the original evidence diagram.
   - On screen: Next: Public pages do not disclose private buyer identities, prices, order volumes, conversion, sell-through, contracts or downstream retail systems.
-  - Credit: Graphic © Rayven-Nikkita Collins; sources in claim ledger
+  - Credit: Graphic © RN Collins; sources in claim ledger
 
 ## Pinterest
 
-- Shanghai — The showroom makes an order city — /assets/evidence/shanghai-day-5.svg — Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+- Shanghai — The showroom makes an order city — /assets/evidence/shanghai-day-5.svg — Graphic: RN Collins; based on the package claim ledger
 - Backstage is infrastructure — /assets/media/shanghai-fashion-week.jpg — 406618197yang · CC BY 4.0; city context only
 
 ## YouTube visual timeline

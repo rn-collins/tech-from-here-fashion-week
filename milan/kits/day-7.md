@@ -1,6 +1,6 @@
 # TFH-MI-D7 — Made in Italy needs a memory system
 
-**Author:** Rayven-Nikkita Collins  
+**Author:** RN Collins  
 **Version:** 3.0 finished written edition  
 **Checked:** 2026-09-09  
 **Package state:** written, graphic, interactive and editable source deliverables complete; recording and third-party participation are separate human-production stages
@@ -189,12 +189,12 @@ Day 7 of Tech From Here × Milan examines Archives, film, image rights, preserva
 
 Use the live Evidence Fitting tool on the publication page. It exposes the three claim states, source cards, rights boundary and open reporting field without collecting data.
 
-## Human production stages
+## Production stages
 
-These are not missing written assets. They require RN or third-party participation:
+Every written asset is finished. What remains is RN's own work; nothing waits on anyone else (RN, Oct 31, 2026):
 
 - [ ] RN release approval
-- [ ] Recording and performance
-- [ ] Named interviews, consent and releases
-- [ ] Story-specific specialist/context review
-- [ ] Item-level permission for any held media
+- [ ] Recording and performance (RN)
+- [ ] Studio fact check against the linked sources
+
+No interviews, releases or permission requests. Images are openly licensed with the licence linked, public domain, RN's own or code-drawn; anything else is linked, not reproduced.

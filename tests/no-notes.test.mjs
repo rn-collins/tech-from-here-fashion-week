@@ -35,7 +35,7 @@ test('all editable kits declare finished written scope without faking recorded m
     const md=fs.readFileSync(path.join(root,`${prefix}kits/day-${day}.md`),'utf8');
     const json=JSON.parse(fs.readFileSync(path.join(root,`${prefix}kits/day-${day}.json`),'utf8'));
     assert.match(md,/Version:\*\* 3\.0 finished written edition/);
-    assert.match(md,/These are not missing written assets/);
+    assert.match(md,/Every written asset is finished/);
     assert.match(json.publication.status,/separate human-production stages/);
     assert.doesNotMatch(md,/finished (video|audio) file|recorded narration|final cut/i);
   }

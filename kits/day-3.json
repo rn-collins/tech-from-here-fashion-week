@@ -37,14 +37,10 @@
     "The rights boundary"
   ],
   "interactiveSpecification": "Canonical View Comparator: user selects attendee, official film, press archive, or search index and sees ownership and access fields.",
-  "interviewTargets": [
-    "runway photographer",
-    "broadcast director",
-    "fashion archivist"
-  ],
-  "objectAndRightsBrief": "Use an authorized BFC video embed only after video-level rights and layered music/footage review.",
+  "interviewTargets": [],
+  "objectAndRightsBrief": "Day 3 plate: an openly licensed or public domain object with its licence linked, or a labeled code-drawn diagram of photography, moving image, indexing. Nothing is requested from anyone.",
   "teachingPrompt": "Who writes the collection when most viewers encounter it through a controlled frame?",
-  "communityCallout": "Request camera maps, call sheets, and firsthand accounts without unpublished client material.",
+  "communityCallout": "None. This piece asks no one for material; it uses public sources only (RN, Oct 31, 2026).",
   "openGapIds": [
     "G-FUTURE-07"
   ],
@@ -52,11 +48,10 @@
   "releaseGates": [
     "Every positive claim resolves to cited support",
     "Every media object has item-level rights disposition",
-    "Open gaps remain visible in copy and end cards",
-    "Named worker/interview consent recorded before quotation"
+    "Open gaps remain visible in copy and end cards"
   ],
   "mediaPolicy": "OA/licensed/original/authorized embed only; selected documentary object installed with exact source-level treatment",
-  "status": "evidence-backed production package; interviews and unresolved future reporting remain open",
+  "status": "evidence-backed production package; unresolved future reporting and owner-final approval remain open",
   "finishedLongform": {
     "headline": "The camera writes the collection",
     "opening": "Most people never encounter a collection in the room. They meet a camera position: selected, timed, compressed, owned and distributed by somebody else.",
@@ -131,7 +126,7 @@
     "caption": "The BFC-commissioned June 2021 digital opening makes moving image part of the programme itself."
   },
   "publication": {
-    "author": "Rayven-Nikkita Collins",
+    "author": "RN Collins",
     "version": "3.0 finished written edition",
     "checked": "2026-09-09",
     "status": "written, graphic, interactive and editable source deliverables complete; recording and third-party participation are separate human-production stages"
@@ -165,7 +160,7 @@
       "An unresolved result is not a universal claim of absence. Private, paywalled, undigitized, translated or show-level material may exist; the open field is retained as a reporting assignment with a named artifact to seek.",
       "London Fashion Week SS2012 at Somerset House, photographed by Knox387, is installed as a documentary witness under CC BY-SA 3.0. It supplies visual context only within the limits stated in its caption; it does not prove the three claims on this page.",
       "For every remembered look, identify the frame-maker, owner, distribution channel and surviving file. Then name what the record still cannot establish and keep the rights status beside the evidence.",
-      "The writing, claim ledger, source cards, lawful documentary object, interactive and downloadable production package are complete. Recording, interviews, specialist review, permissions for additional rights-held media and RN owner-final approval remain explicit human production gates."
+      "The writing, claim ledger, source cards, lawful documentary object, interactive and downloadable production package are complete. Recording, a studio fact check against the linked sources and RN's final approval remain. Nothing waits on anyone else."
     ]
   },
   "audioEdition": {
@@ -181,7 +176,7 @@
       "An unresolved result is not a universal claim of absence. Private, paywalled, undigitized, translated or show-level material may exist; the open field is retained as a reporting assignment with a named artifact to seek.",
       "London Fashion Week SS2012 at Somerset House, photographed by Knox387, is installed as a documentary witness under CC BY-SA 3.0. It supplies visual context only within the limits stated in its caption; it does not prove the three claims on this page.",
       "For every remembered look, identify the frame-maker, owner, distribution channel and surviving file. Then name what the record still cannot establish and keep the rights status beside the evidence.",
-      "The writing, claim ledger, source cards, lawful documentary object, interactive and downloadable production package are complete. Recording, interviews, specialist review, permissions for additional rights-held media and RN owner-final approval remain explicit human production gates."
+      "The writing, claim ledger, source cards, lawful documentary object, interactive and downloadable production package are complete. Recording, a studio fact check against the linked sources and RN's final approval remain. Nothing waits on anyone else."
     ]
   },
   "shortVideos": [
@@ -255,7 +250,7 @@
   "linkedin": "London makes the week visible as a relay among institutional schedule, temporary room, camera, platform, labor, commerce and archive. This chapter follows capture: The collection walks once; cameras, edits, metadata and rights agreements decide which view can be repeated and who can repeat it.\n\nRunway photography and broadcast do more than document a collection: their framing helps establish the version that circulates and survives. That earlier record fixes a point in time; it does not prove an inevitable progression toward the present.\n\nThe distinction is material. A polished interface can survive after its workers, contracts, specifications or permission trail disappear, leaving the audience with an outcome but not its operating history.\n\nThe official London Fashion Week platform combines event pages with designer-controlled films and BFC video channels, making moving image part of the event’s attributable public record rather than an after-the-fact add-on. The claim remains attached to its named source because public visibility is evidence of publication—not independent proof of every underlying practice.\n\nOperationally, the chain runs through the designer, photographer, videographer, editor, image agency and archive. Each controls a different record or decision, while the finished show encourages us to experience those decisions as a single seamless event.\n\nLondon’s governing verb is relay. It is an editorial lens, not a claim about the city’s essence: it helps test how calendars, credentials, media, labor records, commercial data and archives become legible here.\n\nThe bounded search in G-FUTURE-07 did not establish a documented BFC deployment of generative image production; search and classification are not mislabeled as generation. A future plate is therefore a documented trajectory or an explicit open question—not a forecast manufactured from a press release.",
   "beehiiv": {
     "subject": "London 03 — The camera writes the collection",
-    "body": "London makes the week visible as a relay among institutional schedule, temporary room, camera, platform, labor, commerce and archive. This chapter follows capture: The collection walks once; cameras, edits, metadata and rights agreements decide which view can be repeated and who can repeat it.\n\nRunway photography and broadcast do more than document a collection: their framing helps establish the version that circulates and survives. That earlier record fixes a point in time; it does not prove an inevitable progression toward the present.\n\nThe distinction is material. A polished interface can survive after its workers, contracts, specifications or permission trail disappear, leaving the audience with an outcome but not its operating history.\n\nThe official London Fashion Week platform combines event pages with designer-controlled films and BFC video channels, making moving image part of the event’s attributable public record rather than an after-the-fact add-on. The claim remains attached to its named source because public visibility is evidence of publication—not independent proof of every underlying practice.\n\nOperationally, the chain runs through the designer, photographer, videographer, editor, image agency and archive. Each controls a different record or decision, while the finished show encourages us to experience those decisions as a single seamless event.\n\nLondon’s governing verb is relay. It is an editorial lens, not a claim about the city’s essence: it helps test how calendars, credentials, media, labor records, commercial data and archives become legible here.\n\nThe bounded search in G-FUTURE-07 did not establish a documented BFC deployment of generative image production; search and classification are not mislabeled as generation. A future plate is therefore a documented trajectory or an explicit open question—not a forecast manufactured from a press release.\n\nAn unresolved result is not a universal claim of absence. Private, paywalled, undigitized, translated or show-level material may exist; the open field is retained as a reporting assignment with a named artifact to seek.\n\nLondon Fashion Week SS2012 at Somerset House, photographed by Knox387, is installed as a documentary witness under CC BY-SA 3.0. It supplies visual context only within the limits stated in its caption; it does not prove the three claims on this page.\n\nFor every remembered look, identify the frame-maker, owner, distribution channel and surviving file. Then name what the record still cannot establish and keep the rights status beside the evidence.\n\nThe writing, claim ledger, source cards, lawful documentary object, interactive and downloadable production package are complete. Recording, interviews, specialist review, permissions for additional rights-held media and RN owner-final approval remain explicit human production gates."
+    "body": "London makes the week visible as a relay among institutional schedule, temporary room, camera, platform, labor, commerce and archive. This chapter follows capture: The collection walks once; cameras, edits, metadata and rights agreements decide which view can be repeated and who can repeat it.\n\nRunway photography and broadcast do more than document a collection: their framing helps establish the version that circulates and survives. That earlier record fixes a point in time; it does not prove an inevitable progression toward the present.\n\nThe distinction is material. A polished interface can survive after its workers, contracts, specifications or permission trail disappear, leaving the audience with an outcome but not its operating history.\n\nThe official London Fashion Week platform combines event pages with designer-controlled films and BFC video channels, making moving image part of the event’s attributable public record rather than an after-the-fact add-on. The claim remains attached to its named source because public visibility is evidence of publication—not independent proof of every underlying practice.\n\nOperationally, the chain runs through the designer, photographer, videographer, editor, image agency and archive. Each controls a different record or decision, while the finished show encourages us to experience those decisions as a single seamless event.\n\nLondon’s governing verb is relay. It is an editorial lens, not a claim about the city’s essence: it helps test how calendars, credentials, media, labor records, commercial data and archives become legible here.\n\nThe bounded search in G-FUTURE-07 did not establish a documented BFC deployment of generative image production; search and classification are not mislabeled as generation. A future plate is therefore a documented trajectory or an explicit open question—not a forecast manufactured from a press release.\n\nAn unresolved result is not a universal claim of absence. Private, paywalled, undigitized, translated or show-level material may exist; the open field is retained as a reporting assignment with a named artifact to seek.\n\nLondon Fashion Week SS2012 at Somerset House, photographed by Knox387, is installed as a documentary witness under CC BY-SA 3.0. It supplies visual context only within the limits stated in its caption; it does not prove the three claims on this page.\n\nFor every remembered look, identify the frame-maker, owner, distribution channel and surviving file. Then name what the record still cannot establish and keep the rights status beside the evidence.\n\nThe writing, claim ledger, source cards, lawful documentary object, interactive and downloadable production package are complete. Recording, a studio fact check against the linked sources and RN's final approval remain. Nothing waits on anyone else."
   },
   "sourceCards": [
     {
@@ -317,24 +312,13 @@
     "storage": "none"
   },
   "permissionPacket": {
-    "request": "Permission to reproduce additional London day 3 evidence objects in Tech From Here",
-    "mustConfirm": [
-      "rights holder",
-      "exact asset",
-      "territory",
-      "platforms",
-      "duration",
-      "editing/cropping",
-      "credit line",
-      "accessibility derivatives"
-    ],
-    "fallback": "Exact link or authorized embed only"
+    "request": "none",
+    "policy": "No permission requests (RN, Oct 31, 2026). Only openly licensed, public domain, RN's own or code-drawn media is reproduced; everything else is linked, not reproduced.",
+    "fallback": "Exact link only"
   },
   "humanOnly": [
     "RN owner-final approval",
-    "recording/performance",
-    "interviews and releases",
-    "specialist/context review",
-    "permissions for additional rights-held media"
+    "recording/performance (RN)",
+    "studio fact check against the linked sources"
   ]
 }

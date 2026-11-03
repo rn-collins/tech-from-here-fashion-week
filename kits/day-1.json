@@ -37,14 +37,10 @@
     "The missing future record"
   ],
   "interactiveSpecification": "Access Ledger: compare public listing, accreditation, invitation, venue entry, and retained data without collecting user information.",
-  "interviewTargets": [
-    "BFC accreditation operator",
-    "credentialed press member",
-    "accessibility adviser"
-  ],
-  "objectAndRightsBrief": "Locate one historic invitation or schedule with item-level rights; leave the plate empty until G-OBJECT-04 closes.",
+  "interviewTargets": [],
+  "objectAndRightsBrief": "Day 1 plate: an openly licensed or public domain object with its licence linked, or a labeled code-drawn diagram of schedule, accreditation, entry. Nothing is requested from anyone.",
   "teachingPrompt": "Who can know an event exists, who can enter, and what evidence distinguishes those permissions?",
-  "communityCallout": "Request dated LFW invitations, schedules, and accreditation instructions with provenance and contributor terms.",
+  "communityCallout": "None. This piece asks no one for material; it uses public sources only (RN, Oct 31, 2026).",
   "openGapIds": [
     "G-ACCESS-01",
     "G-OBJECT-04",
@@ -54,11 +50,10 @@
   "releaseGates": [
     "Every positive claim resolves to cited support",
     "Every media object has item-level rights disposition",
-    "Open gaps remain visible in copy and end cards",
-    "Named worker/interview consent recorded before quotation"
+    "Open gaps remain visible in copy and end cards"
   ],
   "mediaPolicy": "OA/licensed/original/authorized embed only; selected documentary object installed with exact source-level treatment",
-  "status": "evidence-backed production package; interviews and unresolved future reporting remain open",
+  "status": "evidence-backed production package; unresolved future reporting and owner-final approval remain open",
   "finishedLongform": {
     "headline": "The invitation is an interface",
     "opening": "London Fashion Week can be publicly legible and privately inaccessible at the same time. The schedule tells you that an event exists; accreditation determines whether a professional category is recognized; an invitation determines whether a particular room opens.",
@@ -133,7 +128,7 @@
     "caption": "The BFC records 50 digital-only, 21 hybrid and seven physical-only activations, making the permissions split explicit."
   },
   "publication": {
-    "author": "Rayven-Nikkita Collins",
+    "author": "RN Collins",
     "version": "3.0 finished written edition",
     "checked": "2026-09-09",
     "status": "written, graphic, interactive and editable source deliverables complete; recording and third-party participation are separate human-production stages"
@@ -167,7 +162,7 @@
       "An unresolved result is not a universal claim of absence. Private, paywalled, undigitized, translated or show-level material may exist; the open field is retained as a reporting assignment with a named artifact to seek.",
       "London Fashion Week SS2012 at Somerset House, photographed by Knox387, is installed as a documentary witness under CC BY-SA 3.0. It supplies visual context only within the limits stated in its caption; it does not prove the three claims on this page.",
       "Ask what the interface announces, what credential it recognizes and which final permission actually opens the room. Then name what the record still cannot establish and keep the rights status beside the evidence.",
-      "The writing, claim ledger, source cards, lawful documentary object, interactive and downloadable production package are complete. Recording, interviews, specialist review, permissions for additional rights-held media and RN owner-final approval remain explicit human production gates."
+      "The writing, claim ledger, source cards, lawful documentary object, interactive and downloadable production package are complete. Recording, a studio fact check against the linked sources and RN's final approval remain. Nothing waits on anyone else."
     ]
   },
   "audioEdition": {
@@ -183,7 +178,7 @@
       "An unresolved result is not a universal claim of absence. Private, paywalled, undigitized, translated or show-level material may exist; the open field is retained as a reporting assignment with a named artifact to seek.",
       "London Fashion Week SS2012 at Somerset House, photographed by Knox387, is installed as a documentary witness under CC BY-SA 3.0. It supplies visual context only within the limits stated in its caption; it does not prove the three claims on this page.",
       "Ask what the interface announces, what credential it recognizes and which final permission actually opens the room. Then name what the record still cannot establish and keep the rights status beside the evidence.",
-      "The writing, claim ledger, source cards, lawful documentary object, interactive and downloadable production package are complete. Recording, interviews, specialist review, permissions for additional rights-held media and RN owner-final approval remain explicit human production gates."
+      "The writing, claim ledger, source cards, lawful documentary object, interactive and downloadable production package are complete. Recording, a studio fact check against the linked sources and RN's final approval remain. Nothing waits on anyone else."
     ]
   },
   "shortVideos": [
@@ -257,7 +252,7 @@
   "linkedin": "London makes the week visible as a relay among institutional schedule, temporary room, camera, platform, labor, commerce and archive. This chapter follows access: The decisive technology is not the door but the stack of schedule, accreditation, invitation and identity checks that precedes it.\n\nBy September 2020, London Fashion Week’s official digital hub was freely accessible while its hybrid programme still separated digital-only, combined physical-and-digital, and physical-only events. That earlier record fixes a point in time; it does not prove an inevitable progression toward the present.\n\nThe distinction is material. A polished interface can survive after its workers, contracts, specifications or permission trail disappear, leaving the audience with an outcome but not its operating history.\n\nThe public September 2026 schedule distinguishes physical and digital events, while accreditation remains restricted to defined professional categories with evidence thresholds that differ by role. The claim remains attached to its named source because public visibility is evidence of publication—not independent proof of every underlying practice.\n\nOperationally, the chain runs through the organizer, accrediting body, publicist, security team and guest. Each controls a different record or decision, while the finished show encourages us to experience those decisions as a single seamless event.\n\nLondon’s governing verb is relay. It is an editorial lens, not a claim about the city’s essence: it helps test how calendars, credentials, media, labor records, commercial data and archives become legible here.\n\nThe bounded public-surface search recorded in G-ACCESS-01 did not locate a sufficiently evidenced BFC-owned future change to accreditation or schedule infrastructure. A future plate is therefore a documented trajectory or an explicit open question—not a forecast manufactured from a press release.",
   "beehiiv": {
     "subject": "London 01 — The invitation is an interface",
-    "body": "London makes the week visible as a relay among institutional schedule, temporary room, camera, platform, labor, commerce and archive. This chapter follows access: The decisive technology is not the door but the stack of schedule, accreditation, invitation and identity checks that precedes it.\n\nBy September 2020, London Fashion Week’s official digital hub was freely accessible while its hybrid programme still separated digital-only, combined physical-and-digital, and physical-only events. That earlier record fixes a point in time; it does not prove an inevitable progression toward the present.\n\nThe distinction is material. A polished interface can survive after its workers, contracts, specifications or permission trail disappear, leaving the audience with an outcome but not its operating history.\n\nThe public September 2026 schedule distinguishes physical and digital events, while accreditation remains restricted to defined professional categories with evidence thresholds that differ by role. The claim remains attached to its named source because public visibility is evidence of publication—not independent proof of every underlying practice.\n\nOperationally, the chain runs through the organizer, accrediting body, publicist, security team and guest. Each controls a different record or decision, while the finished show encourages us to experience those decisions as a single seamless event.\n\nLondon’s governing verb is relay. It is an editorial lens, not a claim about the city’s essence: it helps test how calendars, credentials, media, labor records, commercial data and archives become legible here.\n\nThe bounded public-surface search recorded in G-ACCESS-01 did not locate a sufficiently evidenced BFC-owned future change to accreditation or schedule infrastructure. A future plate is therefore a documented trajectory or an explicit open question—not a forecast manufactured from a press release.\n\nAn unresolved result is not a universal claim of absence. Private, paywalled, undigitized, translated or show-level material may exist; the open field is retained as a reporting assignment with a named artifact to seek.\n\nLondon Fashion Week SS2012 at Somerset House, photographed by Knox387, is installed as a documentary witness under CC BY-SA 3.0. It supplies visual context only within the limits stated in its caption; it does not prove the three claims on this page.\n\nAsk what the interface announces, what credential it recognizes and which final permission actually opens the room. Then name what the record still cannot establish and keep the rights status beside the evidence.\n\nThe writing, claim ledger, source cards, lawful documentary object, interactive and downloadable production package are complete. Recording, interviews, specialist review, permissions for additional rights-held media and RN owner-final approval remain explicit human production gates."
+    "body": "London makes the week visible as a relay among institutional schedule, temporary room, camera, platform, labor, commerce and archive. This chapter follows access: The decisive technology is not the door but the stack of schedule, accreditation, invitation and identity checks that precedes it.\n\nBy September 2020, London Fashion Week’s official digital hub was freely accessible while its hybrid programme still separated digital-only, combined physical-and-digital, and physical-only events. That earlier record fixes a point in time; it does not prove an inevitable progression toward the present.\n\nThe distinction is material. A polished interface can survive after its workers, contracts, specifications or permission trail disappear, leaving the audience with an outcome but not its operating history.\n\nThe public September 2026 schedule distinguishes physical and digital events, while accreditation remains restricted to defined professional categories with evidence thresholds that differ by role. The claim remains attached to its named source because public visibility is evidence of publication—not independent proof of every underlying practice.\n\nOperationally, the chain runs through the organizer, accrediting body, publicist, security team and guest. Each controls a different record or decision, while the finished show encourages us to experience those decisions as a single seamless event.\n\nLondon’s governing verb is relay. It is an editorial lens, not a claim about the city’s essence: it helps test how calendars, credentials, media, labor records, commercial data and archives become legible here.\n\nThe bounded public-surface search recorded in G-ACCESS-01 did not locate a sufficiently evidenced BFC-owned future change to accreditation or schedule infrastructure. A future plate is therefore a documented trajectory or an explicit open question—not a forecast manufactured from a press release.\n\nAn unresolved result is not a universal claim of absence. Private, paywalled, undigitized, translated or show-level material may exist; the open field is retained as a reporting assignment with a named artifact to seek.\n\nLondon Fashion Week SS2012 at Somerset House, photographed by Knox387, is installed as a documentary witness under CC BY-SA 3.0. It supplies visual context only within the limits stated in its caption; it does not prove the three claims on this page.\n\nAsk what the interface announces, what credential it recognizes and which final permission actually opens the room. Then name what the record still cannot establish and keep the rights status beside the evidence.\n\nThe writing, claim ledger, source cards, lawful documentary object, interactive and downloadable production package are complete. Recording, a studio fact check against the linked sources and RN's final approval remain. Nothing waits on anyone else."
   },
   "sourceCards": [
     {
@@ -313,24 +308,13 @@
     "storage": "none"
   },
   "permissionPacket": {
-    "request": "Permission to reproduce additional London day 1 evidence objects in Tech From Here",
-    "mustConfirm": [
-      "rights holder",
-      "exact asset",
-      "territory",
-      "platforms",
-      "duration",
-      "editing/cropping",
-      "credit line",
-      "accessibility derivatives"
-    ],
-    "fallback": "Exact link or authorized embed only"
+    "request": "none",
+    "policy": "No permission requests (RN, Oct 31, 2026). Only openly licensed, public domain, RN's own or code-drawn media is reproduced; everything else is linked, not reproduced.",
+    "fallback": "Exact link only"
   },
   "humanOnly": [
     "RN owner-final approval",
-    "recording/performance",
-    "interviews and releases",
-    "specialist/context review",
-    "permissions for additional rights-held media"
+    "recording/performance (RN)",
+    "studio fact check against the linked sources"
   ]
 }

@@ -18,19 +18,19 @@ Protected invitations, films, backstage photography and organizer interfaces rem
 2. **mechanism** — /assets/evidence/tokyo-day-4.svg
    - Crop: detail crop 3; preserve labels and footer credit
    - Caption: The interface carries names, categories, access conditions and venue information across languages, but translation depth varies by record.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Tokyo day 4, Translation becomes infrastructure; mechanism view.
 
 3. **operator** — /assets/evidence/tokyo-day-4.svg
    - Crop: full diagram; preserve labels and footer credit
    - Caption: No reviewed public record documents one season-wide translation workflow, glossary, error process or accessibility standard.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Tokyo day 4, Translation becomes infrastructure; operator view.
 
 4. **record** — /assets/evidence/tokyo-day-4.svg
    - Crop: detail crop 2; preserve labels and footer credit
    - Caption: The organizer operates Japanese and English interfaces across programme, brands, topics and organizational information.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Tokyo day 4, Translation becomes infrastructure; record view.
 
 5. **counterpoint** — /assets/media/tokyo-fashion-week.jpg
@@ -42,13 +42,13 @@ Protected invitations, films, backstage photography and organizer interfaces rem
 6. **future test** — /assets/evidence/tokyo-day-4.svg
    - Crop: detail crop 1; preserve labels and footer credit
    - Caption: No reviewed public record documents one season-wide translation workflow, glossary, error process or accessibility standard.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Tokyo day 4, Translation becomes infrastructure; future test view.
 
 7. **rights boundary** — /assets/evidence/tokyo-day-4.svg
    - Crop: full diagram; preserve labels and footer credit
    - Caption: The organizer operates Japanese and English interfaces across programme, brands, topics and organizational information.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Tokyo day 4, Translation becomes infrastructure; rights boundary view.
 
 8. **closing question** — /assets/media/tokyo-fashion-week.jpg
@@ -68,19 +68,19 @@ Protected invitations, films, backstage photography and organizer interfaces rem
 2. **rights boundary** — /assets/evidence/tokyo-day-4.svg
    - Crop: alternate detail crop; preserve labels and footer credit
    - Caption: The interface carries names, categories, access conditions and venue information across languages, but translation depth varies by record.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Tokyo day 4, Translation becomes infrastructure; mechanism view.
 
 3. **future test** — /assets/evidence/tokyo-day-4.svg
    - Crop: alternate wide crop; preserve labels and footer credit
    - Caption: The organizer operates Japanese and English interfaces across programme, brands, topics and organizational information.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Tokyo day 4, Translation becomes infrastructure; operator view.
 
 4. **counterpoint** — /assets/evidence/tokyo-day-4.svg
    - Crop: alternate detail crop; preserve labels and footer credit
    - Caption: No reviewed public record documents one season-wide translation workflow, glossary, error process or accessibility standard.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Tokyo day 4, Translation becomes infrastructure; record view.
 
 5. **record** — /assets/media/tokyo-fashion-week.jpg
@@ -92,13 +92,13 @@ Protected invitations, films, backstage photography and organizer interfaces rem
 6. **operator** — /assets/evidence/tokyo-day-4.svg
    - Crop: alternate detail crop; preserve labels and footer credit
    - Caption: The organizer operates Japanese and English interfaces across programme, brands, topics and organizational information.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Tokyo day 4, Translation becomes infrastructure; future test view.
 
 7. **mechanism** — /assets/evidence/tokyo-day-4.svg
    - Crop: alternate wide crop; preserve labels and footer credit
    - Caption: No reviewed public record documents one season-wide translation workflow, glossary, error process or accessibility standard.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Tokyo day 4, Translation becomes infrastructure; rights boundary view.
 
 8. **threshold** — /assets/media/tokyo-fashion-week.jpg
@@ -114,14 +114,14 @@ Protected invitations, films, backstage photography and organizer interfaces rem
   - Credit: Tokyographer · CC BY-SA 2.0
 - **12–24s** — Animate only line reveals and state changes in the original evidence diagram.
   - On screen: Now: The interface carries names, categories, access conditions and venue information across languages, but translation depth varies by record.
-  - Credit: Graphic © Rayven-Nikkita Collins; sources in claim ledger
+  - Credit: Graphic © RN Collins; sources in claim ledger
 - **24–36s** — Animate only line reveals and state changes in the original evidence diagram.
   - On screen: Next: No reviewed public record documents one season-wide translation workflow, glossary, error process or accessibility standard.
-  - Credit: Graphic © Rayven-Nikkita Collins; sources in claim ledger
+  - Credit: Graphic © RN Collins; sources in claim ledger
 
 ## Pinterest
 
-- Tokyo — Translation becomes infrastructure — /assets/evidence/tokyo-day-4.svg — Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+- Tokyo — Translation becomes infrastructure — /assets/evidence/tokyo-day-4.svg — Graphic: RN Collins; based on the package claim ledger
 - Circulation is infrastructure — /assets/media/tokyo-fashion-week.jpg — Tokyographer · CC BY-SA 2.0; city context only
 
 ## YouTube visual timeline

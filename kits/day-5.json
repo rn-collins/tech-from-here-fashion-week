@@ -37,14 +37,10 @@
     "No biometric claim"
   ],
   "interactiveSpecification": "Backstage Data Inventory: a non-collecting tool showing purpose, owner, retention, subject right, and unresolved deployment evidence.",
-  "interviewTargets": [
-    "casting director",
-    "model or Equity representative",
-    "privacy and labor researcher"
-  ],
-  "objectAndRightsBrief": "Do not reproduce casting cards or worker data without consent; prioritize a permissioned blank workflow schema.",
+  "interviewTargets": [],
+  "objectAndRightsBrief": "Day 5 plate: an openly licensed or public domain object with its licence linked, or a labeled code-drawn diagram of casting, look tracking, identity data. Nothing is requested from anyone.",
   "teachingPrompt": "Does digitization reduce labor, relocate it, or make a worker newly machine-readable?",
-  "communityCallout": "Invite workers to describe systems without submitting personal, client, or confidential data.",
+  "communityCallout": "None. This piece asks no one for material; it uses public sources only (RN, Oct 31, 2026).",
   "openGapIds": [
     "G-SUPPLIER-06",
     "G-FUTURE-07"
@@ -53,11 +49,10 @@
   "releaseGates": [
     "Every positive claim resolves to cited support",
     "Every media object has item-level rights disposition",
-    "Open gaps remain visible in copy and end cards",
-    "Named worker/interview consent recorded before quotation"
+    "Open gaps remain visible in copy and end cards"
   ],
   "mediaPolicy": "OA/licensed/original/authorized embed only; selected documentary object installed with exact source-level treatment",
-  "status": "evidence-backed production package; interviews and unresolved future reporting remain open",
+  "status": "evidence-backed production package; unresolved future reporting and owner-final approval remain open",
   "finishedLongform": {
     "headline": "Compressed labor",
     "opening": "Backstage technology promises coordination under impossible time pressure. The same field that makes a show run—a name, image, measurement, availability or location—can also make a worker newly extractable.",
@@ -132,7 +127,7 @@
     "caption": "Studios and backstage preparation are visible here; worker data systems remain a separate unresolved question."
   },
   "publication": {
-    "author": "Rayven-Nikkita Collins",
+    "author": "RN Collins",
     "version": "3.0 finished written edition",
     "checked": "2026-09-09",
     "status": "written, graphic, interactive and editable source deliverables complete; recording and third-party participation are separate human-production stages"
@@ -166,7 +161,7 @@
       "An unresolved result is not a universal claim of absence. Private, paywalled, undigitized, translated or show-level material may exist; the open field is retained as a reporting assignment with a named artifact to seek.",
       "London Fashion Week SS2012 at Somerset House, photographed by Knox387, is installed as a documentary witness under CC BY-SA 3.0. It supplies visual context only within the limits stated in its caption; it does not prove the three claims on this page.",
       "Inventory the data field, operational need, person affected, retention period and route for correction or deletion. Then name what the record still cannot establish and keep the rights status beside the evidence.",
-      "The writing, claim ledger, source cards, lawful documentary object, interactive and downloadable production package are complete. Recording, interviews, specialist review, permissions for additional rights-held media and RN owner-final approval remain explicit human production gates."
+      "The writing, claim ledger, source cards, lawful documentary object, interactive and downloadable production package are complete. Recording, a studio fact check against the linked sources and RN's final approval remain. Nothing waits on anyone else."
     ]
   },
   "audioEdition": {
@@ -182,7 +177,7 @@
       "An unresolved result is not a universal claim of absence. Private, paywalled, undigitized, translated or show-level material may exist; the open field is retained as a reporting assignment with a named artifact to seek.",
       "London Fashion Week SS2012 at Somerset House, photographed by Knox387, is installed as a documentary witness under CC BY-SA 3.0. It supplies visual context only within the limits stated in its caption; it does not prove the three claims on this page.",
       "Inventory the data field, operational need, person affected, retention period and route for correction or deletion. Then name what the record still cannot establish and keep the rights status beside the evidence.",
-      "The writing, claim ledger, source cards, lawful documentary object, interactive and downloadable production package are complete. Recording, interviews, specialist review, permissions for additional rights-held media and RN owner-final approval remain explicit human production gates."
+      "The writing, claim ledger, source cards, lawful documentary object, interactive and downloadable production package are complete. Recording, a studio fact check against the linked sources and RN's final approval remain. Nothing waits on anyone else."
     ]
   },
   "shortVideos": [
@@ -256,7 +251,7 @@
   "linkedin": "London makes the week visible as a relay among institutional schedule, temporary room, camera, platform, labor, commerce and archive. This chapter follows backstage coordination: The same field that helps a show run—a name, measurement, image, availability or location—can also make labor newly trackable and extractable.\n\nThe BFC’s 2016 Designer Fashion Fund series documents designers and teams preparing in studios and backstage for London Fashion Week, offering a worker-visible record without proving a week-wide software stack. That earlier record fixes a point in time; it does not prove an inevitable progression toward the present.\n\nThe distinction is material. A polished interface can survive after its workers, contracts, specifications or permission trail disappear, leaving the audience with an outcome but not its operating history.\n\nThe BFC publicly specifies a dedicated producer and production team for supported NEWGEN showcases, while current public records do not establish a named week-wide casting, measurement or look-tracking platform. The labor layer is verified; the data stack remains unresolved. The claim remains attached to its named source because public visibility is evidence of publication—not independent proof of every underlying practice.\n\nOperationally, the chain runs through the model, dresser, casting team, producer, agent and software operator. Each controls a different record or decision, while the finished show encourages us to experience those decisions as a single seamless event.\n\nLondon’s governing verb is relay. It is an editorial lens, not a claim about the city’s essence: it helps test how calendars, credentials, media, labor records, commercial data and archives become legible here.\n\nThe bounded search in G-FUTURE-07 did not establish a biometric or digital-identity deployment; future reporting must include labor, privacy, consent, and model-rights evidence. A future plate is therefore a documented trajectory or an explicit open question—not a forecast manufactured from a press release.",
   "beehiiv": {
     "subject": "London 05 — Compressed labor",
-    "body": "London makes the week visible as a relay among institutional schedule, temporary room, camera, platform, labor, commerce and archive. This chapter follows backstage coordination: The same field that helps a show run—a name, measurement, image, availability or location—can also make labor newly trackable and extractable.\n\nThe BFC’s 2016 Designer Fashion Fund series documents designers and teams preparing in studios and backstage for London Fashion Week, offering a worker-visible record without proving a week-wide software stack. That earlier record fixes a point in time; it does not prove an inevitable progression toward the present.\n\nThe distinction is material. A polished interface can survive after its workers, contracts, specifications or permission trail disappear, leaving the audience with an outcome but not its operating history.\n\nThe BFC publicly specifies a dedicated producer and production team for supported NEWGEN showcases, while current public records do not establish a named week-wide casting, measurement or look-tracking platform. The labor layer is verified; the data stack remains unresolved. The claim remains attached to its named source because public visibility is evidence of publication—not independent proof of every underlying practice.\n\nOperationally, the chain runs through the model, dresser, casting team, producer, agent and software operator. Each controls a different record or decision, while the finished show encourages us to experience those decisions as a single seamless event.\n\nLondon’s governing verb is relay. It is an editorial lens, not a claim about the city’s essence: it helps test how calendars, credentials, media, labor records, commercial data and archives become legible here.\n\nThe bounded search in G-FUTURE-07 did not establish a biometric or digital-identity deployment; future reporting must include labor, privacy, consent, and model-rights evidence. A future plate is therefore a documented trajectory or an explicit open question—not a forecast manufactured from a press release.\n\nAn unresolved result is not a universal claim of absence. Private, paywalled, undigitized, translated or show-level material may exist; the open field is retained as a reporting assignment with a named artifact to seek.\n\nLondon Fashion Week SS2012 at Somerset House, photographed by Knox387, is installed as a documentary witness under CC BY-SA 3.0. It supplies visual context only within the limits stated in its caption; it does not prove the three claims on this page.\n\nInventory the data field, operational need, person affected, retention period and route for correction or deletion. Then name what the record still cannot establish and keep the rights status beside the evidence.\n\nThe writing, claim ledger, source cards, lawful documentary object, interactive and downloadable production package are complete. Recording, interviews, specialist review, permissions for additional rights-held media and RN owner-final approval remain explicit human production gates."
+    "body": "London makes the week visible as a relay among institutional schedule, temporary room, camera, platform, labor, commerce and archive. This chapter follows backstage coordination: The same field that helps a show run—a name, measurement, image, availability or location—can also make labor newly trackable and extractable.\n\nThe BFC’s 2016 Designer Fashion Fund series documents designers and teams preparing in studios and backstage for London Fashion Week, offering a worker-visible record without proving a week-wide software stack. That earlier record fixes a point in time; it does not prove an inevitable progression toward the present.\n\nThe distinction is material. A polished interface can survive after its workers, contracts, specifications or permission trail disappear, leaving the audience with an outcome but not its operating history.\n\nThe BFC publicly specifies a dedicated producer and production team for supported NEWGEN showcases, while current public records do not establish a named week-wide casting, measurement or look-tracking platform. The labor layer is verified; the data stack remains unresolved. The claim remains attached to its named source because public visibility is evidence of publication—not independent proof of every underlying practice.\n\nOperationally, the chain runs through the model, dresser, casting team, producer, agent and software operator. Each controls a different record or decision, while the finished show encourages us to experience those decisions as a single seamless event.\n\nLondon’s governing verb is relay. It is an editorial lens, not a claim about the city’s essence: it helps test how calendars, credentials, media, labor records, commercial data and archives become legible here.\n\nThe bounded search in G-FUTURE-07 did not establish a biometric or digital-identity deployment; future reporting must include labor, privacy, consent, and model-rights evidence. A future plate is therefore a documented trajectory or an explicit open question—not a forecast manufactured from a press release.\n\nAn unresolved result is not a universal claim of absence. Private, paywalled, undigitized, translated or show-level material may exist; the open field is retained as a reporting assignment with a named artifact to seek.\n\nLondon Fashion Week SS2012 at Somerset House, photographed by Knox387, is installed as a documentary witness under CC BY-SA 3.0. It supplies visual context only within the limits stated in its caption; it does not prove the three claims on this page.\n\nInventory the data field, operational need, person affected, retention period and route for correction or deletion. Then name what the record still cannot establish and keep the rights status beside the evidence.\n\nThe writing, claim ledger, source cards, lawful documentary object, interactive and downloadable production package are complete. Recording, a studio fact check against the linked sources and RN's final approval remain. Nothing waits on anyone else."
   },
   "sourceCards": [
     {
@@ -314,24 +309,13 @@
     "storage": "none"
   },
   "permissionPacket": {
-    "request": "Permission to reproduce additional London day 5 evidence objects in Tech From Here",
-    "mustConfirm": [
-      "rights holder",
-      "exact asset",
-      "territory",
-      "platforms",
-      "duration",
-      "editing/cropping",
-      "credit line",
-      "accessibility derivatives"
-    ],
-    "fallback": "Exact link or authorized embed only"
+    "request": "none",
+    "policy": "No permission requests (RN, Oct 31, 2026). Only openly licensed, public domain, RN's own or code-drawn media is reproduced; everything else is linked, not reproduced.",
+    "fallback": "Exact link only"
   },
   "humanOnly": [
     "RN owner-final approval",
-    "recording/performance",
-    "interviews and releases",
-    "specialist/context review",
-    "permissions for additional rights-held media"
+    "recording/performance (RN)",
+    "studio fact check against the linked sources"
   ]
 }

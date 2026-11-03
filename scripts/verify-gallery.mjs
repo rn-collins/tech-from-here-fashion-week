@@ -44,12 +44,13 @@ for (const { entry, ed } of owners.filter(o => !releasedIds.has(o.entry.id))) {
 const order = released.map(e => editionFor(e.id));
 released.forEach((entry, i) => {
   const ed = order[i];
-  for (const rel of [ed.galleryPath, ed.publicationPath, ed.dayPath, ed.excavationPath].filter(Boolean)) if (!exists(rel)) fail(`released piece ${entry.id} is missing /${rel}`);
+  for (const rel of [ed.galleryPath, `${ed.galleryPath}/sources`, ed.publicationPath, ed.dayPath, ed.excavationPath].filter(Boolean)) if (!exists(rel)) fail(`released piece ${entry.id} is missing /${rel}`);
   const page = path.join(out, ed.galleryPath, 'index.html');
   if (!fs.existsSync(page)) return;
   const html = fs.readFileSync(page, 'utf8');
   const need = [
     'href="/"',
+    `href="/${ed.galleryPath}/sources"`,
     entry.longFormUrl && `href="${entry.longFormUrl}"`,
     entry.sourcePageUrl && `href="${entry.sourcePageUrl}"`,
     ...Object.values(entry.postUrls || {}).flat().filter(Boolean).map(u => `href="${u}"`),
@@ -79,15 +80,24 @@ for (const [f, text] of corpus.filter(([f]) => f.endsWith('.html'))) {
 // 5. Sitemap lists exactly the public pages.
 const sitemap = fs.readFileSync(path.join(out, 'sitemap.xml'), 'utf8');
 const locs = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1]);
-const expected = [`${siteBase}/`, ...order.flatMap(ed => [ed.galleryPath, ed.publicationPath, ed.dayPath, ed.excavationPath].filter(Boolean).map(p => `${siteBase}/${p}`))];
+const expected = [`${siteBase}/`, ...order.flatMap(ed => [ed.galleryPath, `${ed.galleryPath}/sources`, ed.publicationPath, ed.dayPath, ed.excavationPath].filter(Boolean).map(p => `${siteBase}/${p}`))];
 if (JSON.stringify(locs) !== JSON.stringify(expected)) fail(`sitemap lists ${locs.length} URLs, expected ${expected.length}`);
 for (const loc of locs) if (!exists(new URL(loc).pathname.replace(/^\/+/, '').replace(/\/+$/, ''))) fail(`sitemap URL missing from dist: ${loc}`);
 
 // 6. Generated pages use plain writing.
-for (const f of ['index.html', '404.html', ...order.map(ed => `${ed.galleryPath}/index.html`)]) {
+for (const f of ['index.html', '404.html', ...order.flatMap(ed => [`${ed.galleryPath}/index.html`, `${ed.galleryPath}/sources/index.html`])]) {
   if (!fileSet.has(f)) continue;
   const visible = fs.readFileSync(path.join(out, f), 'utf8').replace(/<style[\s\S]*?<\/style>/g, '').replace(/<[^>]+>/g, ' ');
   if (/[–—!]/.test(visible)) fail(`${f} has an em dash, en dash or exclamation point`);
+}
+
+// 7. Every photo credit on a sources page links its source page.
+for (const ed of order) {
+  const f = `${ed.galleryPath}/sources/index.html`;
+  if (!fileSet.has(f)) continue;
+  const html = fs.readFileSync(path.join(out, f), 'utf8');
+  const credits = html.split('<h2>Photo credits</h2>')[1]?.split('<h2>')[0] || '';
+  for (const li of credits.match(/<li>[\s\S]*?<\/li>/g) || []) if (!/>Source page<\/a>/.test(li)) fail(`${f} has a photo credit without a source link`);
 }
 
 if (failures.length) {

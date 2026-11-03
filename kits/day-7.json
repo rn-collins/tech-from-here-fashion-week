@@ -37,14 +37,10 @@
     "Absence remains visible"
   ],
   "interactiveSpecification": "Claims Fitting Room: test an environmental statement for boundary, baseline, method, verifier, and season.",
-  "interviewTargets": [
-    "fashion curator",
-    "web archivist",
-    "independent sustainability researcher"
-  ],
-  "objectAndRightsBrief": "Close G-OBJECT-04 with one edition-relevant open object, or retain the designed void.",
+  "interviewTargets": [],
+  "objectAndRightsBrief": "Day 7 plate: an openly licensed or public domain object with its licence linked, or a labeled code-drawn diagram of archives, measurement, accountability. Nothing is requested from anyone.",
   "teachingPrompt": "How does preservation infrastructure decide which technical history remains citable?",
-  "communityCallout": "Request ephemera and oral-history leads under explicit ownership, consent, withdrawal, and preservation terms.",
+  "communityCallout": "None. This piece asks no one for material; it uses public sources only (RN, Oct 31, 2026).",
   "openGapIds": [
     "G-OBJECT-04",
     "G-MEASURE-05",
@@ -54,11 +50,10 @@
   "releaseGates": [
     "Every positive claim resolves to cited support",
     "Every media object has item-level rights disposition",
-    "Open gaps remain visible in copy and end cards",
-    "Named worker/interview consent recorded before quotation"
+    "Open gaps remain visible in copy and end cards"
   ],
   "mediaPolicy": "OA/licensed/original/authorized embed only; selected documentary object installed with exact source-level treatment",
-  "status": "evidence-backed production package; interviews and unresolved future reporting remain open",
+  "status": "evidence-backed production package; unresolved future reporting and owner-final approval remain open",
   "finishedLongform": {
     "headline": "What the week leaves behind",
     "opening": "Fashion Week disappears by design. The venue returns to another use; the schedule changes; links decay; platforms reorder. What remains becomes the evidence from which future histories are made.",
@@ -133,7 +128,7 @@
     "caption": "Two organizer-controlled surfaces show what a live interface retains—and what only survives because an event page remains addressable."
   },
   "publication": {
-    "author": "Rayven-Nikkita Collins",
+    "author": "RN Collins",
     "version": "3.0 finished written edition",
     "checked": "2026-09-09",
     "status": "written, graphic, interactive and editable source deliverables complete; recording and third-party participation are separate human-production stages"
@@ -167,7 +162,7 @@
       "An unresolved result is not a universal claim of absence. Private, paywalled, undigitized, translated or show-level material may exist; the open field is retained as a reporting assignment with a named artifact to seek.",
       "London Fashion Week SS2012 at Somerset House, photographed by Knox387, is installed as a documentary witness under CC BY-SA 3.0. It supplies visual context only within the limits stated in its caption; it does not prove the three claims on this page.",
       "Trace what survived, in whose custody, under which metadata and reuse terms—and record what did not. Then name what the record still cannot establish and keep the rights status beside the evidence.",
-      "The writing, claim ledger, source cards, lawful documentary object, interactive and downloadable production package are complete. Recording, interviews, specialist review, permissions for additional rights-held media and RN owner-final approval remain explicit human production gates."
+      "The writing, claim ledger, source cards, lawful documentary object, interactive and downloadable production package are complete. Recording, a studio fact check against the linked sources and RN's final approval remain. Nothing waits on anyone else."
     ]
   },
   "audioEdition": {
@@ -183,7 +178,7 @@
       "An unresolved result is not a universal claim of absence. Private, paywalled, undigitized, translated or show-level material may exist; the open field is retained as a reporting assignment with a named artifact to seek.",
       "London Fashion Week SS2012 at Somerset House, photographed by Knox387, is installed as a documentary witness under CC BY-SA 3.0. It supplies visual context only within the limits stated in its caption; it does not prove the three claims on this page.",
       "Trace what survived, in whose custody, under which metadata and reuse terms—and record what did not. Then name what the record still cannot establish and keep the rights status beside the evidence.",
-      "The writing, claim ledger, source cards, lawful documentary object, interactive and downloadable production package are complete. Recording, interviews, specialist review, permissions for additional rights-held media and RN owner-final approval remain explicit human production gates."
+      "The writing, claim ledger, source cards, lawful documentary object, interactive and downloadable production package are complete. Recording, a studio fact check against the linked sources and RN's final approval remain. Nothing waits on anyone else."
     ]
   },
   "shortVideos": [
@@ -257,7 +252,7 @@
   "linkedin": "London makes the week visible as a relay among institutional schedule, temporary room, camera, platform, labor, commerce and archive. This chapter follows memory: The venue disappears, schedules change and links decay; preservation choices determine which technical history remains citable and contestable.\n\nThe survival of schedules, films, and interface states shapes which versions of London Fashion Week remain researchable. That earlier record fixes a point in time; it does not prove an inevitable progression toward the present.\n\nThe distinction is material. A polished interface can survive after its workers, contracts, specifications or permission trail disappear, leaving the audience with an outcome but not its operating history.\n\nThe live schedule, retained 2020 event page, official video channel, museum collection, and web archive preserve different layers of London Fashion Week under different access and reuse conditions. The claim remains attached to its named source because public visibility is evidence of publication—not independent proof of every underlying practice.\n\nOperationally, the chain runs through the organizer, photographer, institution, web archivist, rights holder and researcher. Each controls a different record or decision, while the finished show encourages us to experience those decisions as a single seamless event.\n\nLondon’s governing verb is relay. It is an editorial lens, not a claim about the city’s essence: it helps test how calendars, credentials, media, labor records, commercial data and archives become legible here.\n\nThe bounded search in G-MEASURE-05 did not confirm a complete public event-level measurement boundary, baseline, and verification method for a future London edition. A future plate is therefore a documented trajectory or an explicit open question—not a forecast manufactured from a press release.",
   "beehiiv": {
     "subject": "London 07 — What the week leaves behind",
-    "body": "London makes the week visible as a relay among institutional schedule, temporary room, camera, platform, labor, commerce and archive. This chapter follows memory: The venue disappears, schedules change and links decay; preservation choices determine which technical history remains citable and contestable.\n\nThe survival of schedules, films, and interface states shapes which versions of London Fashion Week remain researchable. That earlier record fixes a point in time; it does not prove an inevitable progression toward the present.\n\nThe distinction is material. A polished interface can survive after its workers, contracts, specifications or permission trail disappear, leaving the audience with an outcome but not its operating history.\n\nThe live schedule, retained 2020 event page, official video channel, museum collection, and web archive preserve different layers of London Fashion Week under different access and reuse conditions. The claim remains attached to its named source because public visibility is evidence of publication—not independent proof of every underlying practice.\n\nOperationally, the chain runs through the organizer, photographer, institution, web archivist, rights holder and researcher. Each controls a different record or decision, while the finished show encourages us to experience those decisions as a single seamless event.\n\nLondon’s governing verb is relay. It is an editorial lens, not a claim about the city’s essence: it helps test how calendars, credentials, media, labor records, commercial data and archives become legible here.\n\nThe bounded search in G-MEASURE-05 did not confirm a complete public event-level measurement boundary, baseline, and verification method for a future London edition. A future plate is therefore a documented trajectory or an explicit open question—not a forecast manufactured from a press release.\n\nAn unresolved result is not a universal claim of absence. Private, paywalled, undigitized, translated or show-level material may exist; the open field is retained as a reporting assignment with a named artifact to seek.\n\nLondon Fashion Week SS2012 at Somerset House, photographed by Knox387, is installed as a documentary witness under CC BY-SA 3.0. It supplies visual context only within the limits stated in its caption; it does not prove the three claims on this page.\n\nTrace what survived, in whose custody, under which metadata and reuse terms—and record what did not. Then name what the record still cannot establish and keep the rights status beside the evidence.\n\nThe writing, claim ledger, source cards, lawful documentary object, interactive and downloadable production package are complete. Recording, interviews, specialist review, permissions for additional rights-held media and RN owner-final approval remain explicit human production gates."
+    "body": "London makes the week visible as a relay among institutional schedule, temporary room, camera, platform, labor, commerce and archive. This chapter follows memory: The venue disappears, schedules change and links decay; preservation choices determine which technical history remains citable and contestable.\n\nThe survival of schedules, films, and interface states shapes which versions of London Fashion Week remain researchable. That earlier record fixes a point in time; it does not prove an inevitable progression toward the present.\n\nThe distinction is material. A polished interface can survive after its workers, contracts, specifications or permission trail disappear, leaving the audience with an outcome but not its operating history.\n\nThe live schedule, retained 2020 event page, official video channel, museum collection, and web archive preserve different layers of London Fashion Week under different access and reuse conditions. The claim remains attached to its named source because public visibility is evidence of publication—not independent proof of every underlying practice.\n\nOperationally, the chain runs through the organizer, photographer, institution, web archivist, rights holder and researcher. Each controls a different record or decision, while the finished show encourages us to experience those decisions as a single seamless event.\n\nLondon’s governing verb is relay. It is an editorial lens, not a claim about the city’s essence: it helps test how calendars, credentials, media, labor records, commercial data and archives become legible here.\n\nThe bounded search in G-MEASURE-05 did not confirm a complete public event-level measurement boundary, baseline, and verification method for a future London edition. A future plate is therefore a documented trajectory or an explicit open question—not a forecast manufactured from a press release.\n\nAn unresolved result is not a universal claim of absence. Private, paywalled, undigitized, translated or show-level material may exist; the open field is retained as a reporting assignment with a named artifact to seek.\n\nLondon Fashion Week SS2012 at Somerset House, photographed by Knox387, is installed as a documentary witness under CC BY-SA 3.0. It supplies visual context only within the limits stated in its caption; it does not prove the three claims on this page.\n\nTrace what survived, in whose custody, under which metadata and reuse terms—and record what did not. Then name what the record still cannot establish and keep the rights status beside the evidence.\n\nThe writing, claim ledger, source cards, lawful documentary object, interactive and downloadable production package are complete. Recording, a studio fact check against the linked sources and RN's final approval remain. Nothing waits on anyone else."
   },
   "sourceCards": [
     {
@@ -323,24 +318,13 @@
     "storage": "none"
   },
   "permissionPacket": {
-    "request": "Permission to reproduce additional London day 7 evidence objects in Tech From Here",
-    "mustConfirm": [
-      "rights holder",
-      "exact asset",
-      "territory",
-      "platforms",
-      "duration",
-      "editing/cropping",
-      "credit line",
-      "accessibility derivatives"
-    ],
-    "fallback": "Exact link or authorized embed only"
+    "request": "none",
+    "policy": "No permission requests (RN, Oct 31, 2026). Only openly licensed, public domain, RN's own or code-drawn media is reproduced; everything else is linked, not reproduced.",
+    "fallback": "Exact link only"
   },
   "humanOnly": [
     "RN owner-final approval",
-    "recording/performance",
-    "interviews and releases",
-    "specialist/context review",
-    "permissions for additional rights-held media"
+    "recording/performance (RN)",
+    "studio fact check against the linked sources"
   ]
 }

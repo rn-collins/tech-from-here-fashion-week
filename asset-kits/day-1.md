@@ -18,19 +18,19 @@ Protected invitations, films, backstage photography and organizer interfaces rem
 2. **mechanism** — /assets/evidence/london-day-1.svg
    - Crop: detail crop 3; preserve labels and footer credit
    - Caption: The public September 2026 schedule distinguishes physical and digital events, while accreditation remains restricted to defined professional categories with evidence thresholds that differ by role.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for London day 1, The invitation is an interface; mechanism view.
 
 3. **operator** — /assets/evidence/london-day-1.svg
    - Crop: full diagram; preserve labels and footer credit
    - Caption: The bounded public-surface search recorded in G-ACCESS-01 did not locate a sufficiently evidenced BFC-owned future change to accreditation or schedule infrastructure.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for London day 1, The invitation is an interface; operator view.
 
 4. **record** — /assets/evidence/london-day-1.svg
    - Crop: detail crop 2; preserve labels and footer credit
    - Caption: By September 2020, London Fashion Week’s official digital hub was freely accessible while its hybrid programme still separated digital-only, combined physical-and-digital, and physical-only events.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for London day 1, The invitation is an interface; record view.
 
 5. **counterpoint** — /assets/media/london-fashion-week.jpg
@@ -42,13 +42,13 @@ Protected invitations, films, backstage photography and organizer interfaces rem
 6. **future test** — /assets/evidence/london-day-1.svg
    - Crop: detail crop 1; preserve labels and footer credit
    - Caption: The bounded public-surface search recorded in G-ACCESS-01 did not locate a sufficiently evidenced BFC-owned future change to accreditation or schedule infrastructure.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for London day 1, The invitation is an interface; future test view.
 
 7. **rights boundary** — /assets/evidence/london-day-1.svg
    - Crop: full diagram; preserve labels and footer credit
    - Caption: By September 2020, London Fashion Week’s official digital hub was freely accessible while its hybrid programme still separated digital-only, combined physical-and-digital, and physical-only events.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for London day 1, The invitation is an interface; rights boundary view.
 
 8. **closing question** — /assets/media/london-fashion-week.jpg
@@ -68,19 +68,19 @@ Protected invitations, films, backstage photography and organizer interfaces rem
 2. **rights boundary** — /assets/evidence/london-day-1.svg
    - Crop: alternate detail crop; preserve labels and footer credit
    - Caption: The public September 2026 schedule distinguishes physical and digital events, while accreditation remains restricted to defined professional categories with evidence thresholds that differ by role.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for London day 1, The invitation is an interface; mechanism view.
 
 3. **future test** — /assets/evidence/london-day-1.svg
    - Crop: alternate wide crop; preserve labels and footer credit
    - Caption: By September 2020, London Fashion Week’s official digital hub was freely accessible while its hybrid programme still separated digital-only, combined physical-and-digital, and physical-only events.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for London day 1, The invitation is an interface; operator view.
 
 4. **counterpoint** — /assets/evidence/london-day-1.svg
    - Crop: alternate detail crop; preserve labels and footer credit
    - Caption: The bounded public-surface search recorded in G-ACCESS-01 did not locate a sufficiently evidenced BFC-owned future change to accreditation or schedule infrastructure.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for London day 1, The invitation is an interface; record view.
 
 5. **record** — /assets/media/london-fashion-week.jpg
@@ -92,13 +92,13 @@ Protected invitations, films, backstage photography and organizer interfaces rem
 6. **operator** — /assets/evidence/london-day-1.svg
    - Crop: alternate detail crop; preserve labels and footer credit
    - Caption: By September 2020, London Fashion Week’s official digital hub was freely accessible while its hybrid programme still separated digital-only, combined physical-and-digital, and physical-only events.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for London day 1, The invitation is an interface; future test view.
 
 7. **mechanism** — /assets/evidence/london-day-1.svg
    - Crop: alternate wide crop; preserve labels and footer credit
    - Caption: The bounded public-surface search recorded in G-ACCESS-01 did not locate a sufficiently evidenced BFC-owned future change to accreditation or schedule infrastructure.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for London day 1, The invitation is an interface; rights boundary view.
 
 8. **threshold** — /assets/media/london-fashion-week.jpg
@@ -114,14 +114,14 @@ Protected invitations, films, backstage photography and organizer interfaces rem
   - Credit: Knox387 · CC BY-SA 3.0
 - **12–24s** — Animate only line reveals and state changes in the original evidence diagram.
   - On screen: Now: The public September 2026 schedule distinguishes physical and digital events, while accreditation remains restricted to defined professional categories with evidence thresholds that differ by role.
-  - Credit: Graphic © Rayven-Nikkita Collins; sources in claim ledger
+  - Credit: Graphic © RN Collins; sources in claim ledger
 - **24–36s** — Animate only line reveals and state changes in the original evidence diagram.
   - On screen: Next: The bounded public-surface search recorded in G-ACCESS-01 did not locate a sufficiently evidenced BFC-owned future change to accreditation or schedule infrastructure.
-  - Credit: Graphic © Rayven-Nikkita Collins; sources in claim ledger
+  - Credit: Graphic © RN Collins; sources in claim ledger
 
 ## Pinterest
 
-- London — The invitation is an interface — /assets/evidence/london-day-1.svg — Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+- London — The invitation is an interface — /assets/evidence/london-day-1.svg — Graphic: RN Collins; based on the package claim ledger
 - Access is infrastructure — /assets/media/london-fashion-week.jpg — Knox387 · CC BY-SA 3.0; city context only
 
 ## YouTube visual timeline

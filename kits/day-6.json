@@ -37,14 +37,10 @@
     "Implementation is not complete"
   ],
   "interactiveSpecification": "Product Data Boundary: inspect identifier, material, actor, provenance, and missing field against the enacted-law context.",
-  "interviewTargets": [
-    "brand operations lead",
-    "wholesale buyer",
-    "EU product-data specialist"
-  ],
-  "objectAndRightsBrief": "Locate a permissioned historic line sheet or create an original schema diagram; no vendor UI screenshot without review.",
+  "interviewTargets": [],
+  "objectAndRightsBrief": "Day 6 plate: an openly licensed or public domain object with its licence linked, or a labeled code-drawn diagram of line sheets, wholesale, product data. Nothing is requested from anyone.",
   "teachingPrompt": "How do we distinguish an enacted framework, a delegated requirement, a vendor product, and an actual brand deployment?",
-  "communityCallout": "Request redacted line sheets and confirmed season-specific showroom workflows.",
+  "communityCallout": "None. This piece asks no one for material; it uses public sources only (RN, Oct 31, 2026).",
   "openGapIds": [
     "G-SUPPLIER-06"
   ],
@@ -52,11 +48,10 @@
   "releaseGates": [
     "Every positive claim resolves to cited support",
     "Every media object has item-level rights disposition",
-    "Open gaps remain visible in copy and end cards",
-    "Named worker/interview consent recorded before quotation"
+    "Open gaps remain visible in copy and end cards"
   ],
   "mediaPolicy": "OA/licensed/original/authorized embed only; selected documentary object installed with exact source-level treatment",
-  "status": "evidence-backed production package; interviews and unresolved future reporting remain open",
+  "status": "evidence-backed production package; unresolved future reporting and owner-final approval remain open",
   "finishedLongform": {
     "headline": "From attention to object",
     "opening": "The runway becomes a business when attention meets an order. Between those moments sit line sheets, showrooms, buyer journeys, identifiers, product data and systems whose adoption is often claimed more quickly than it can be proved.",
@@ -131,7 +126,7 @@
     "caption": "The tender connects audience journeys, livestreaming, e-commerce, wholesale, digital showrooms and named web technologies."
   },
   "publication": {
-    "author": "Rayven-Nikkita Collins",
+    "author": "RN Collins",
     "version": "3.0 finished written edition",
     "checked": "2026-09-09",
     "status": "written, graphic, interactive and editable source deliverables complete; recording and third-party participation are separate human-production stages"
@@ -165,7 +160,7 @@
       "An unresolved result is not a universal claim of absence. Private, paywalled, undigitized, translated or show-level material may exist; the open field is retained as a reporting assignment with a named artifact to seek.",
       "London Fashion Week SS2012 at Somerset House, photographed by Knox387, is installed as a documentary witness under CC BY-SA 3.0. It supplies visual context only within the limits stated in its caption; it does not prove the three claims on this page.",
       "Separate enacted rule, technical standard, vendor promise, pilot and verified deployment. Then name what the record still cannot establish and keep the rights status beside the evidence.",
-      "The writing, claim ledger, source cards, lawful documentary object, interactive and downloadable production package are complete. Recording, interviews, specialist review, permissions for additional rights-held media and RN owner-final approval remain explicit human production gates."
+      "The writing, claim ledger, source cards, lawful documentary object, interactive and downloadable production package are complete. Recording, a studio fact check against the linked sources and RN's final approval remain. Nothing waits on anyone else."
     ]
   },
   "audioEdition": {
@@ -181,7 +176,7 @@
       "An unresolved result is not a universal claim of absence. Private, paywalled, undigitized, translated or show-level material may exist; the open field is retained as a reporting assignment with a named artifact to seek.",
       "London Fashion Week SS2012 at Somerset House, photographed by Knox387, is installed as a documentary witness under CC BY-SA 3.0. It supplies visual context only within the limits stated in its caption; it does not prove the three claims on this page.",
       "Separate enacted rule, technical standard, vendor promise, pilot and verified deployment. Then name what the record still cannot establish and keep the rights status beside the evidence.",
-      "The writing, claim ledger, source cards, lawful documentary object, interactive and downloadable production package are complete. Recording, interviews, specialist review, permissions for additional rights-held media and RN owner-final approval remain explicit human production gates."
+      "The writing, claim ledger, source cards, lawful documentary object, interactive and downloadable production package are complete. Recording, a studio fact check against the linked sources and RN's final approval remain. Nothing waits on anyone else."
     ]
   },
   "shortVideos": [
@@ -255,7 +250,7 @@
   "linkedin": "London makes the week visible as a relay among institutional schedule, temporary room, camera, platform, labor, commerce and archive. This chapter follows commerce: Between runway attention and an order sit identifiers, line sheets, showrooms, buyer permissions and product records whose adoption is often claimed faster than it is proved.\n\nPhysical line sheets and buyer appointments are the proposed historic entry point, pending a London-specific primary artifact. That earlier record fixes a point in time; it does not prove an inevitable progression toward the present.\n\nThe distinction is material. A polished interface can survive after its workers, contracts, specifications or permission trail disappear, leaving the audience with an outcome but not its operating history.\n\nThe BFC’s 2021 platform brief explicitly required journeys for retailers and buyers and framed designer return through e-commerce and wholesale opportunities; it named digital showrooms and retailer orders as intended platform functions. The claim remains attached to its named source because public visibility is evidence of publication—not independent proof of every underlying practice.\n\nOperationally, the chain runs through the brand, showroom, buyer, retailer, platform and regulator. Each controls a different record or decision, while the finished show encourages us to experience those decisions as a single seamless event.\n\nLondon’s governing verb is relay. It is an editorial lens, not a claim about the city’s essence: it helps test how calendars, credentials, media, labor records, commercial data and archives become legible here.\n\nThe EU Ecodesign for Sustainable Products Regulation entered into force on 18 July 2024 and establishes a framework that includes digital product passports; it is not a BFC-owned plan. A future plate is therefore a documented trajectory or an explicit open question—not a forecast manufactured from a press release.",
   "beehiiv": {
     "subject": "London 06 — From attention to object",
-    "body": "London makes the week visible as a relay among institutional schedule, temporary room, camera, platform, labor, commerce and archive. This chapter follows commerce: Between runway attention and an order sit identifiers, line sheets, showrooms, buyer permissions and product records whose adoption is often claimed faster than it is proved.\n\nPhysical line sheets and buyer appointments are the proposed historic entry point, pending a London-specific primary artifact. That earlier record fixes a point in time; it does not prove an inevitable progression toward the present.\n\nThe distinction is material. A polished interface can survive after its workers, contracts, specifications or permission trail disappear, leaving the audience with an outcome but not its operating history.\n\nThe BFC’s 2021 platform brief explicitly required journeys for retailers and buyers and framed designer return through e-commerce and wholesale opportunities; it named digital showrooms and retailer orders as intended platform functions. The claim remains attached to its named source because public visibility is evidence of publication—not independent proof of every underlying practice.\n\nOperationally, the chain runs through the brand, showroom, buyer, retailer, platform and regulator. Each controls a different record or decision, while the finished show encourages us to experience those decisions as a single seamless event.\n\nLondon’s governing verb is relay. It is an editorial lens, not a claim about the city’s essence: it helps test how calendars, credentials, media, labor records, commercial data and archives become legible here.\n\nThe EU Ecodesign for Sustainable Products Regulation entered into force on 18 July 2024 and establishes a framework that includes digital product passports; it is not a BFC-owned plan. A future plate is therefore a documented trajectory or an explicit open question—not a forecast manufactured from a press release.\n\nAn unresolved result is not a universal claim of absence. Private, paywalled, undigitized, translated or show-level material may exist; the open field is retained as a reporting assignment with a named artifact to seek.\n\nLondon Fashion Week SS2012 at Somerset House, photographed by Knox387, is installed as a documentary witness under CC BY-SA 3.0. It supplies visual context only within the limits stated in its caption; it does not prove the three claims on this page.\n\nSeparate enacted rule, technical standard, vendor promise, pilot and verified deployment. Then name what the record still cannot establish and keep the rights status beside the evidence.\n\nThe writing, claim ledger, source cards, lawful documentary object, interactive and downloadable production package are complete. Recording, interviews, specialist review, permissions for additional rights-held media and RN owner-final approval remain explicit human production gates."
+    "body": "London makes the week visible as a relay among institutional schedule, temporary room, camera, platform, labor, commerce and archive. This chapter follows commerce: Between runway attention and an order sit identifiers, line sheets, showrooms, buyer permissions and product records whose adoption is often claimed faster than it is proved.\n\nPhysical line sheets and buyer appointments are the proposed historic entry point, pending a London-specific primary artifact. That earlier record fixes a point in time; it does not prove an inevitable progression toward the present.\n\nThe distinction is material. A polished interface can survive after its workers, contracts, specifications or permission trail disappear, leaving the audience with an outcome but not its operating history.\n\nThe BFC’s 2021 platform brief explicitly required journeys for retailers and buyers and framed designer return through e-commerce and wholesale opportunities; it named digital showrooms and retailer orders as intended platform functions. The claim remains attached to its named source because public visibility is evidence of publication—not independent proof of every underlying practice.\n\nOperationally, the chain runs through the brand, showroom, buyer, retailer, platform and regulator. Each controls a different record or decision, while the finished show encourages us to experience those decisions as a single seamless event.\n\nLondon’s governing verb is relay. It is an editorial lens, not a claim about the city’s essence: it helps test how calendars, credentials, media, labor records, commercial data and archives become legible here.\n\nThe EU Ecodesign for Sustainable Products Regulation entered into force on 18 July 2024 and establishes a framework that includes digital product passports; it is not a BFC-owned plan. A future plate is therefore a documented trajectory or an explicit open question—not a forecast manufactured from a press release.\n\nAn unresolved result is not a universal claim of absence. Private, paywalled, undigitized, translated or show-level material may exist; the open field is retained as a reporting assignment with a named artifact to seek.\n\nLondon Fashion Week SS2012 at Somerset House, photographed by Knox387, is installed as a documentary witness under CC BY-SA 3.0. It supplies visual context only within the limits stated in its caption; it does not prove the three claims on this page.\n\nSeparate enacted rule, technical standard, vendor promise, pilot and verified deployment. Then name what the record still cannot establish and keep the rights status beside the evidence.\n\nThe writing, claim ledger, source cards, lawful documentary object, interactive and downloadable production package are complete. Recording, a studio fact check against the linked sources and RN's final approval remain. Nothing waits on anyone else."
   },
   "sourceCards": [
     {
@@ -311,24 +306,13 @@
     "storage": "none"
   },
   "permissionPacket": {
-    "request": "Permission to reproduce additional London day 6 evidence objects in Tech From Here",
-    "mustConfirm": [
-      "rights holder",
-      "exact asset",
-      "territory",
-      "platforms",
-      "duration",
-      "editing/cropping",
-      "credit line",
-      "accessibility derivatives"
-    ],
-    "fallback": "Exact link or authorized embed only"
+    "request": "none",
+    "policy": "No permission requests (RN, Oct 31, 2026). Only openly licensed, public domain, RN's own or code-drawn media is reproduced; everything else is linked, not reproduced.",
+    "fallback": "Exact link only"
   },
   "humanOnly": [
     "RN owner-final approval",
-    "recording/performance",
-    "interviews and releases",
-    "specialist/context review",
-    "permissions for additional rights-held media"
+    "recording/performance (RN)",
+    "studio fact check against the linked sources"
   ]
 }

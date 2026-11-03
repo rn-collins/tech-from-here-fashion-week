@@ -24,7 +24,7 @@ function publishable(rel) {
 
 const esc = value => String(value).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 // Plain writing on generated pages: no em or en dashes, no exclamation points.
-const plain = value => String(value).replace(/\s*[–—]\s*/g, ', ').replace(/!/g, '.');
+const plain = value => String(value).replace(/(\d)\s*[–—]\s*(\d)/g, '$1 to $2').replace(/\s*[–—]\s*/g, ', ').replace(/!/g, '.');
 
 fs.rmSync(out, { recursive: true, force: true });
 fs.mkdirSync(out, { recursive: true });
@@ -94,10 +94,37 @@ const linkBar = ed => {
     ['Long-form', `/${ed.publicationPath}`],
     ed.dayPath && ['Day page', `/${ed.dayPath}`],
     ['Evidence record', `/${ed.excavationPath}`],
+    ['Sources and credits', `/${sourcesPath(ed)}`],
     ed.entry.sourcePageUrl && ['Source page', ed.entry.sourcePageUrl]
   ].filter(Boolean);
-  return `<nav class="gallery-links" aria-label="This piece" style="font:14px/1.5 system-ui,sans-serif;padding:10px 16px;display:flex;flex-wrap:wrap;gap:6px 18px;border-bottom:1px solid currentColor">${items.map(([label, href]) => `<a href="${esc(href)}">${esc(label)}</a>`).join('')}</nav>`;
+  return `<nav class="gallery-links" aria-label="This piece" style="font:13px/1.5 &quot;IBM Plex Mono&quot;,monospace;padding:10px 16px;display:flex;flex-wrap:wrap;gap:6px 18px;border-bottom:1px solid currentColor">${items.map(([label, href]) => `<a href="${esc(href)}">${esc(label)}</a>`).join('')}</nav>`;
 };
+
+// Each edition has a sources and credits page under its gallery path, so the
+// release gate owns it and it is absent from dist while the edition is held.
+const sourcesPath = ed => `${ed.galleryPath}/sources`;
+const readJson = rel => { const f = path.join(root, rel); return fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : null; };
+const PHOTO_LED = Object.fromEntries(['london', 'new-york'].map(city => [city, readJson(`data/photo-led-media/${city}.json`) || []]));
+const IMAGE_POLICY = 'Images here are openly licensed with the licence linked, public domain, RN Collins originals or code-drawn diagrams. There are no news-agency or stock photos and no AI imagery. Every other source is linked, not reproduced, and nothing in this piece waits on anyone\'s permission.';
+
+function sourcesFor(ed) {
+  const candidates = readJson(`data/excavation/candidates/${ed.slug}.json`) || [];
+  const linkable = candidates.filter(c => /^https?:\/\//.test(c.canonicalUrl || '') && c.decision !== 'selected recurring witness');
+  const cited = linkable.filter(c => /directly cited/i.test(c.claimRelevance || ''));
+  const further = linkable.filter(c => !/directly cited/i.test(c.claimRelevance || ''));
+  const witnesses = candidates.filter(c => c.decision === 'selected recurring witness' && /^https?:\/\//.test(c.canonicalUrl || ''))
+    .map(c => ({ title: c.title, creator: c.creator, institution: c.institution, date: c.date, page: c.canonicalUrl, license: c.rightsStatement, licenseUrl: c.licenseUrl }));
+  const pubFile = path.join(root, ed.publicationPath, 'index.html');
+  const assetKit = path.join(root, `${ed.prefix}asset-kits/day-${ed.day}.json`);
+  // Photos on the story page, plus photos the platform frames use (listed in the asset kit).
+  const pub = [pubFile, assetKit].filter(f => fs.existsSync(f)).map(f => fs.readFileSync(f, 'utf8')).join('\n');
+  const photos = (PHOTO_LED[ed.city.id] || []).filter(p => p.localFile && pub.includes(p.localFile))
+    .map(p => ({ title: p.title, creator: p.creator, institution: p.institution, date: p.date, page: p.sourcePageUrl, license: p.license, licenseUrl: p.licenseUrl }));
+  return { cited, further, credits: [...witnesses, ...photos] };
+}
+
+const sourceItem = c => `<li><a href="${esc(c.canonicalUrl)}">${esc(plain(c.title))}</a>${c.institution ? `, ${esc(plain(c.institution))}` : ''}${c.date && c.date !== 'current' ? ` (${esc(plain(c.date))})` : ''}</li>`;
+const creditItem = c => `<li>${esc(plain(c.title))}${c.creator ? ` by ${esc(plain(c.creator))}` : ''}${c.institution ? `, ${esc(plain(c.institution))}` : ''}${c.date ? ` (${esc(plain(c.date))})` : ''}. ${c.licenseUrl ? `<a href="${esc(c.licenseUrl)}">${esc(plain(c.license))}</a>` : esc(plain(c.license || ''))}. <a href="${esc(c.page)}">Source page</a></li>`;
 
 // Pages for released pieces must be registered before any rewriting, so that
 // links between a piece's own pages resolve.
@@ -106,6 +133,7 @@ for (const ed of editions) {
   if (ed.dayPath) pagesOut.add(ed.dayPath);
   pagesOut.add(ed.excavationPath);
   pagesOut.add(ed.galleryPath);
+  pagesOut.add(sourcesPath(ed));
 }
 
 for (const ed of editions) {
@@ -118,6 +146,8 @@ for (const ed of editions) {
   }
 }
 
+const FONT_FILES = ['Inter-latin-400', 'Inter-latin-600', 'Inter-latin-800', 'IBMPlexMono-latin-400'].map(n => `assets/fonts/${n}.woff2`);
+for (const f of FONT_FILES) if (publish(f) === null) throw new Error(`Missing brand font ${f}`);
 const shell = ({ title, description, canonical, image, body }) => `<!doctype html>
 <html lang="en">
 <head>
@@ -132,15 +162,19 @@ const shell = ({ title, description, canonical, image, body }) => `<!doctype htm
 <meta property="og:url" content="${esc(canonical)}">
 ${image ? `<meta property="og:image" content="${esc(image)}">\n<meta name="twitter:card" content="summary_large_image">\n<meta name="twitter:image" content="${esc(image)}">` : '<meta name="twitter:card" content="summary">'}
 <style>
-:root{--bg:#f6f3ee;--fg:#1b1a17;--muted:#5d5a53;--line:#d8d2c7;--accent:#8a3b12}
-@media (prefers-color-scheme:dark){:root{--bg:#141311;--fg:#ece8e1;--muted:#a8a298;--line:#35322d;--accent:#e39a6c}}
+@font-face{font-family:Inter;font-weight:400;font-display:swap;src:url("/assets/fonts/Inter-latin-400.woff2") format("woff2")}
+@font-face{font-family:Inter;font-weight:600;font-display:swap;src:url("/assets/fonts/Inter-latin-600.woff2") format("woff2")}
+@font-face{font-family:Inter;font-weight:800;font-display:swap;src:url("/assets/fonts/Inter-latin-800.woff2") format("woff2")}
+@font-face{font-family:"IBM Plex Mono";font-weight:400;font-display:swap;src:url("/assets/fonts/IBMPlexMono-latin-400.woff2") format("woff2")}
+:root{--bg:#F7F6F2;--fg:#2B2D31;--muted:#5A5C60;--line:#DEDCD6;--accent:#3A6B1F;--bar:#4F8A2E}
+@media (prefers-color-scheme:dark){:root{--bg:#2B2D31;--fg:#F7F6F2;--muted:#B9BBBF;--line:#44474D;--accent:#F7F6F2;--bar:#4F8A2E}}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 Georgia,"Times New Roman",serif}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 Inter,sans-serif;border-top:8px solid var(--bar)}
 main{max-width:880px;margin:0 auto;padding:40px 16px 64px}
-header p,nav,footer,.meta{font:14px/1.5 system-ui,-apple-system,sans-serif;color:var(--muted)}
-h1{font-size:2.2rem;line-height:1.15;margin:.2em 0 .4em}
-h2{font-size:1.2rem;margin:2em 0 .5em}
-a{color:var(--accent)}
+header p,nav,footer,.meta{font:13px/1.5 "IBM Plex Mono",monospace;color:var(--muted)}
+h1{font-size:2.2rem;line-height:1.15;margin:.2em 0 .4em;font-weight:800}
+h2{font-size:1.2rem;margin:2em 0 .5em;font-weight:600}
+a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:2px}
 ul.cards{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
 ul.cards li{border:1px solid var(--line);padding:14px}
 ul.cards img,figure img{width:100%;height:auto;display:block}
@@ -152,7 +186,7 @@ footer{margin-top:48px;border-top:1px solid var(--line);padding-top:16px}
 <body>
 <main>
 ${body}
-<footer>Tech From Here by Rayven-Nikkita Collins. Each piece appears here on its release day. <a href="https://rn-selected-work.vercel.app/">RN Collins, selected work</a><p><a href="https://github.com/rn-collins/tech-from-here-fashion-week" target="_blank" rel="noopener noreferrer">View source on GitHub ↗</a></p></footer>
+<footer>Tech From Here by RN Collins. Each piece appears here on its release day. <a href="https://rn-selected-work.vercel.app/">RN Collins, selected work</a><p><a href="https://github.com/rn-collins/tech-from-here-fashion-week" target="_blank" rel="noopener noreferrer">View source on GitHub ↗</a></p></footer>
 </main>
 </body>
 </html>
@@ -174,7 +208,8 @@ editions.forEach((ed, index) => {
     entry.sourcePageUrl ? `<li>Source page: <a href="${esc(entry.sourcePageUrl)}">${esc(entry.sourcePageUrl)}</a></li>` : '',
     entry.longFormUrl ? `<li>Long-form: <a href="${esc(entry.longFormUrl)}">Read the full piece</a></li>` : '',
     ed.dayPath ? `<li>Day page: <a href="/${esc(ed.dayPath)}">${esc(ed.city.name)}, day ${ed.day}</a></li>` : '',
-    `<li>Evidence record: <a href="/${esc(ed.excavationPath)}">What was found and what it may be used for</a></li>`
+    `<li>Evidence record: <a href="/${esc(ed.excavationPath)}">What was found and what it may be used for</a></li>`,
+    `<li>Sources and credits: <a href="/${esc(sourcesPath(ed))}">Every source and photo credit for this piece</a></li>`
   ].filter(Boolean).join('\n');
   const body = `<header><p><a href="/">Gallery</a> / ${esc(ed.city.name)}, day ${ed.day}</p><h1>${esc(title)}</h1><p class="meta">Released ${esc(entry.releasedAt)}</p></header>
 ${image ? `<figure><img src="/${esc(image)}" alt="${esc(title)}" width="1200" height="630"></figure>` : ''}
@@ -189,10 +224,26 @@ ${links}
 </nav>`;
   writePage(ed.galleryPath, shell({
     title: `${title}, Tech From Here`,
-    description: `${ed.city.name} Fashion Week, day ${ed.day}. A Tech From Here piece by Rayven-Nikkita Collins.`,
+    description: `${ed.city.name} Fashion Week, day ${ed.day}. A Tech From Here piece by RN Collins.`,
     canonical: `${siteBase}/${ed.galleryPath}`,
     image: image ? `${siteBase}/${image}` : null,
     body
+  }));
+  const src = sourcesFor(ed);
+  writePage(sourcesPath(ed), shell({
+    title: `Sources and credits: ${title}, Tech From Here`,
+    description: `Every source and photo credit for ${ed.city.name} Fashion Week, day ${ed.day}.`,
+    canonical: `${siteBase}/${sourcesPath(ed)}`,
+    image: null,
+    body: `<header><p><a href="/">Gallery</a> / <a href="/${esc(ed.galleryPath)}">${esc(ed.city.name)}, day ${ed.day}</a> / Sources</p><h1>Sources and credits</h1><p>${esc(title)}</p></header>
+<h2>Sources cited in this piece</h2>
+${src.cited.length ? `<ul class="links">\n${src.cited.map(sourceItem).join('\n')}\n</ul>` : '<p>None listed.</p>'}
+${src.further.length ? `<h2>Further reading</h2>\n<ul class="links">\n${src.further.map(sourceItem).join('\n')}\n</ul>` : ''}
+<h2>Photo credits</h2>
+${src.credits.length ? `<ul class="links">\n${src.credits.map(creditItem).join('\n')}\n</ul>` : '<p>No photographs. The images are code-drawn.</p>'}
+<h2>How images are chosen</h2>
+<p>${esc(plain(IMAGE_POLICY))}</p>
+<p><a href="/${esc(ed.galleryPath)}">Back to the piece</a></p>`
   }));
 });
 
@@ -218,7 +269,7 @@ fs.writeFileSync(path.join(out, '404.html'), shell({
   body: '<header><h1>This page is not available</h1></header><p><a href="/">Go to the gallery index</a></p>'
 }).replace('<meta charset="utf-8">', '<meta charset="utf-8">\n<meta name="robots" content="noindex">'));
 
-const urls = ['', ...editions.flatMap(ed => [ed.galleryPath, ed.publicationPath, ed.dayPath, ed.excavationPath].filter(Boolean))];
+const urls = ['', ...editions.flatMap(ed => [ed.galleryPath, sourcesPath(ed), ed.publicationPath, ed.dayPath, ed.excavationPath].filter(Boolean))];
 fs.writeFileSync(path.join(out, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(u => `  <url><loc>${esc(`${siteBase}/${u}`)}</loc></url>`).join('\n')}\n</urlset>\n`);
 fs.writeFileSync(path.join(out, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${siteBase}/sitemap.xml\n`);
 

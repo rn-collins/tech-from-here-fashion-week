@@ -18,19 +18,19 @@ Protected invitations, films, backstage photography and organizer interfaces rem
 2. **mechanism** — /assets/evidence/paris-day-6.svg
    - Crop: detail crop 3; preserve labels and footer credit
    - Caption: The EU textile strategy anticipates product-passport information for textiles; neither record proves every Paris runway look currently carries a passport.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Paris day 6, The garment becomes an address; mechanism view.
 
 3. **operator** — /assets/evidence/paris-day-6.svg
    - Crop: full diagram; preserve labels and footer credit
    - Caption: Textile-specific delegated rules, data fields and dates must be tracked through official EU records; no FHCM implementation is asserted.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Paris day 6, The garment becomes an address; operator view.
 
 4. **record** — /assets/evidence/paris-day-6.svg
    - Crop: detail crop 2; preserve labels and footer credit
    - Caption: Regulation (EU) 2024/1781 establishes an ecodesign framework that includes digital product passports and applies through later product-specific requirements.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Paris day 6, The garment becomes an address; record view.
 
 5. **counterpoint** — /assets/media/paris-fashion-week.jpg
@@ -42,13 +42,13 @@ Protected invitations, films, backstage photography and organizer interfaces rem
 6. **future test** — /assets/evidence/paris-day-6.svg
    - Crop: detail crop 1; preserve labels and footer credit
    - Caption: Textile-specific delegated rules, data fields and dates must be tracked through official EU records; no FHCM implementation is asserted.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Paris day 6, The garment becomes an address; future test view.
 
 7. **rights boundary** — /assets/evidence/paris-day-6.svg
    - Crop: full diagram; preserve labels and footer credit
    - Caption: Regulation (EU) 2024/1781 establishes an ecodesign framework that includes digital product passports and applies through later product-specific requirements.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Paris day 6, The garment becomes an address; rights boundary view.
 
 8. **closing question** — /assets/media/paris-fashion-week.jpg
@@ -68,19 +68,19 @@ Protected invitations, films, backstage photography and organizer interfaces rem
 2. **rights boundary** — /assets/evidence/paris-day-6.svg
    - Crop: alternate detail crop; preserve labels and footer credit
    - Caption: The EU textile strategy anticipates product-passport information for textiles; neither record proves every Paris runway look currently carries a passport.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Paris day 6, The garment becomes an address; mechanism view.
 
 3. **future test** — /assets/evidence/paris-day-6.svg
    - Crop: alternate wide crop; preserve labels and footer credit
    - Caption: Regulation (EU) 2024/1781 establishes an ecodesign framework that includes digital product passports and applies through later product-specific requirements.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Paris day 6, The garment becomes an address; operator view.
 
 4. **counterpoint** — /assets/evidence/paris-day-6.svg
    - Crop: alternate detail crop; preserve labels and footer credit
    - Caption: Textile-specific delegated rules, data fields and dates must be tracked through official EU records; no FHCM implementation is asserted.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Paris day 6, The garment becomes an address; record view.
 
 5. **record** — /assets/media/paris-fashion-week.jpg
@@ -92,13 +92,13 @@ Protected invitations, films, backstage photography and organizer interfaces rem
 6. **operator** — /assets/evidence/paris-day-6.svg
    - Crop: alternate detail crop; preserve labels and footer credit
    - Caption: Regulation (EU) 2024/1781 establishes an ecodesign framework that includes digital product passports and applies through later product-specific requirements.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Paris day 6, The garment becomes an address; future test view.
 
 7. **mechanism** — /assets/evidence/paris-day-6.svg
    - Crop: alternate wide crop; preserve labels and footer credit
    - Caption: Textile-specific delegated rules, data fields and dates must be tracked through official EU records; no FHCM implementation is asserted.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Paris day 6, The garment becomes an address; rights boundary view.
 
 8. **threshold** — /assets/media/paris-fashion-week.jpg
@@ -114,14 +114,14 @@ Protected invitations, films, backstage photography and organizer interfaces rem
   - Credit: Kooyuh · CC BY-SA 4.0
 - **12–24s** — Animate only line reveals and state changes in the original evidence diagram.
   - On screen: Now: The EU textile strategy anticipates product-passport information for textiles; neither record proves every Paris runway look currently carries a passport.
-  - Credit: Graphic © Rayven-Nikkita Collins; sources in claim ledger
+  - Credit: Graphic © RN Collins; sources in claim ledger
 - **24–36s** — Animate only line reveals and state changes in the original evidence diagram.
   - On screen: Next: Textile-specific delegated rules, data fields and dates must be tracked through official EU records; no FHCM implementation is asserted.
-  - Credit: Graphic © Rayven-Nikkita Collins; sources in claim ledger
+  - Credit: Graphic © RN Collins; sources in claim ledger
 
 ## Pinterest
 
-- Paris — The garment becomes an address — /assets/evidence/paris-day-6.svg — Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+- Paris — The garment becomes an address — /assets/evidence/paris-day-6.svg — Graphic: RN Collins; based on the package claim ledger
 - Commerce is infrastructure — /assets/media/paris-fashion-week.jpg — Kooyuh · CC BY-SA 4.0; city context only
 
 ## YouTube visual timeline

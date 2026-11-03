@@ -18,19 +18,19 @@ Protected invitations, films, backstage photography and organizer interfaces rem
 2. **mechanism** — /assets/evidence/london-day-2.svg
    - Crop: detail crop 3; preserve labels and footer credit
    - Caption: For BFC NEWGEN recipients, the current published support package names a dedicated show producer and production team plus basic lighting, seating, sound, security and BFC-venue space subject to availability. It does not identify the season-specific suppliers, cue stack or technical drawings.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for London day 2, The runway is a machine; mechanism view.
 
 3. **operator** — /assets/evidence/london-day-2.svg
    - Crop: full diagram; preserve labels and footer credit
    - Caption: The bounded search in G-FUTURE-07 did not locate a funded or dated BFC-owned future staging system; concept films are not presented as plans.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for London day 2, The runway is a machine; operator view.
 
 4. **record** — /assets/evidence/london-day-2.svg
    - Crop: detail crop 2; preserve labels and footer credit
    - Caption: The British Fashion Council’s official February 2018 360-degree highlights preserve a navigable moving-image record of shows, presentations, and backstage spaces, but do not by themselves identify every supplier or technical cue.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for London day 2, The runway is a machine; record view.
 
 5. **counterpoint** — /assets/media/london-fashion-week.jpg
@@ -42,13 +42,13 @@ Protected invitations, films, backstage photography and organizer interfaces rem
 6. **future test** — /assets/evidence/london-day-2.svg
    - Crop: detail crop 1; preserve labels and footer credit
    - Caption: The bounded search in G-FUTURE-07 did not locate a funded or dated BFC-owned future staging system; concept films are not presented as plans.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for London day 2, The runway is a machine; future test view.
 
 7. **rights boundary** — /assets/evidence/london-day-2.svg
    - Crop: full diagram; preserve labels and footer credit
    - Caption: The British Fashion Council’s official February 2018 360-degree highlights preserve a navigable moving-image record of shows, presentations, and backstage spaces, but do not by themselves identify every supplier or technical cue.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for London day 2, The runway is a machine; rights boundary view.
 
 8. **closing question** — /assets/media/london-fashion-week.jpg
@@ -68,19 +68,19 @@ Protected invitations, films, backstage photography and organizer interfaces rem
 2. **rights boundary** — /assets/evidence/london-day-2.svg
    - Crop: alternate detail crop; preserve labels and footer credit
    - Caption: For BFC NEWGEN recipients, the current published support package names a dedicated show producer and production team plus basic lighting, seating, sound, security and BFC-venue space subject to availability. It does not identify the season-specific suppliers, cue stack or technical drawings.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for London day 2, The runway is a machine; mechanism view.
 
 3. **future test** — /assets/evidence/london-day-2.svg
    - Crop: alternate wide crop; preserve labels and footer credit
    - Caption: The British Fashion Council’s official February 2018 360-degree highlights preserve a navigable moving-image record of shows, presentations, and backstage spaces, but do not by themselves identify every supplier or technical cue.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for London day 2, The runway is a machine; operator view.
 
 4. **counterpoint** — /assets/evidence/london-day-2.svg
    - Crop: alternate detail crop; preserve labels and footer credit
    - Caption: The bounded search in G-FUTURE-07 did not locate a funded or dated BFC-owned future staging system; concept films are not presented as plans.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for London day 2, The runway is a machine; record view.
 
 5. **record** — /assets/media/london-fashion-week.jpg
@@ -92,13 +92,13 @@ Protected invitations, films, backstage photography and organizer interfaces rem
 6. **operator** — /assets/evidence/london-day-2.svg
    - Crop: alternate detail crop; preserve labels and footer credit
    - Caption: The British Fashion Council’s official February 2018 360-degree highlights preserve a navigable moving-image record of shows, presentations, and backstage spaces, but do not by themselves identify every supplier or technical cue.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for London day 2, The runway is a machine; future test view.
 
 7. **mechanism** — /assets/evidence/london-day-2.svg
    - Crop: alternate wide crop; preserve labels and footer credit
    - Caption: The bounded search in G-FUTURE-07 did not locate a funded or dated BFC-owned future staging system; concept films are not presented as plans.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for London day 2, The runway is a machine; rights boundary view.
 
 8. **threshold** — /assets/media/london-fashion-week.jpg
@@ -114,14 +114,14 @@ Protected invitations, films, backstage photography and organizer interfaces rem
   - Credit: Knox387 · CC BY-SA 3.0
 - **12–24s** — Animate only line reveals and state changes in the original evidence diagram.
   - On screen: Now: For BFC NEWGEN recipients, the current published support package names a dedicated show producer and production team plus basic lighting, seating, sound, security and BFC-venue space subject to availability. It does not identify the season-specific suppliers, cue stack or technical drawings.
-  - Credit: Graphic © Rayven-Nikkita Collins; sources in claim ledger
+  - Credit: Graphic © RN Collins; sources in claim ledger
 - **24–36s** — Animate only line reveals and state changes in the original evidence diagram.
   - On screen: Next: The bounded search in G-FUTURE-07 did not locate a funded or dated BFC-owned future staging system; concept films are not presented as plans.
-  - Credit: Graphic © Rayven-Nikkita Collins; sources in claim ledger
+  - Credit: Graphic © RN Collins; sources in claim ledger
 
 ## Pinterest
 
-- London — The runway is a machine — /assets/evidence/london-day-2.svg — Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+- London — The runway is a machine — /assets/evidence/london-day-2.svg — Graphic: RN Collins; based on the package claim ledger
 - Stage is infrastructure — /assets/media/london-fashion-week.jpg — Knox387 · CC BY-SA 3.0; city context only
 
 ## YouTube visual timeline
