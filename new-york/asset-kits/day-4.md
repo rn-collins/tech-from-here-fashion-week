@@ -18,19 +18,19 @@ Protected invitations, films, backstage photography and organizer interfaces rem
 2. **mechanism** — /assets/evidence/new-york-day-4.svg
    - Crop: detail crop 3; preserve labels and footer credit
    - Caption: In September 2025, CFDA and Rockefeller Center announced public NYFW streams at the Rink and Channel Gardens, supported by Genesys.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for New York day 4, The sidewalk becomes a screen; mechanism view.
 
 3. **operator** — /assets/evidence/new-york-day-4.svg
    - Crop: full diagram; preserve labels and footer credit
    - Caption: No equivalent public-screen partnership for September 2026 is assumed until an organizer or venue publishes one.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for New York day 4, The sidewalk becomes a screen; operator view.
 
 4. **record** — /assets/evidence/new-york-day-4.svg
    - Crop: detail crop 2; preserve labels and footer credit
    - Caption: CFDA launched RUNWAY360 with support for livestreams, AR/VR, 360-degree media and social integrations during the September 2020 digital pivot.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for New York day 4, The sidewalk becomes a screen; record view.
 
 5. **counterpoint** — /assets/media/nyc-fashion-week.jpg
@@ -42,13 +42,13 @@ Protected invitations, films, backstage photography and organizer interfaces rem
 6. **future test** — /assets/evidence/new-york-day-4.svg
    - Crop: detail crop 1; preserve labels and footer credit
    - Caption: No equivalent public-screen partnership for September 2026 is assumed until an organizer or venue publishes one.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for New York day 4, The sidewalk becomes a screen; future test view.
 
 7. **rights boundary** — /assets/evidence/new-york-day-4.svg
    - Crop: full diagram; preserve labels and footer credit
    - Caption: CFDA launched RUNWAY360 with support for livestreams, AR/VR, 360-degree media and social integrations during the September 2020 digital pivot.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for New York day 4, The sidewalk becomes a screen; rights boundary view.
 
 8. **closing question** — /assets/media/nyc-fashion-week.jpg
@@ -68,19 +68,19 @@ Protected invitations, films, backstage photography and organizer interfaces rem
 2. **rights boundary** — /assets/evidence/new-york-day-4.svg
    - Crop: alternate detail crop; preserve labels and footer credit
    - Caption: In September 2025, CFDA and Rockefeller Center announced public NYFW streams at the Rink and Channel Gardens, supported by Genesys.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for New York day 4, The sidewalk becomes a screen; mechanism view.
 
 3. **future test** — /assets/evidence/new-york-day-4.svg
    - Crop: alternate wide crop; preserve labels and footer credit
    - Caption: CFDA launched RUNWAY360 with support for livestreams, AR/VR, 360-degree media and social integrations during the September 2020 digital pivot.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for New York day 4, The sidewalk becomes a screen; operator view.
 
 4. **counterpoint** — /assets/evidence/new-york-day-4.svg
    - Crop: alternate detail crop; preserve labels and footer credit
    - Caption: No equivalent public-screen partnership for September 2026 is assumed until an organizer or venue publishes one.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for New York day 4, The sidewalk becomes a screen; record view.
 
 5. **record** — /assets/media/nyc-fashion-week.jpg
@@ -92,13 +92,13 @@ Protected invitations, films, backstage photography and organizer interfaces rem
 6. **operator** — /assets/evidence/new-york-day-4.svg
    - Crop: alternate detail crop; preserve labels and footer credit
    - Caption: CFDA launched RUNWAY360 with support for livestreams, AR/VR, 360-degree media and social integrations during the September 2020 digital pivot.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for New York day 4, The sidewalk becomes a screen; future test view.
 
 7. **mechanism** — /assets/evidence/new-york-day-4.svg
    - Crop: alternate wide crop; preserve labels and footer credit
    - Caption: No equivalent public-screen partnership for September 2026 is assumed until an organizer or venue publishes one.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for New York day 4, The sidewalk becomes a screen; rights boundary view.
 
 8. **threshold** — /assets/media/nyc-fashion-week.jpg
@@ -114,14 +114,14 @@ Protected invitations, films, backstage photography and organizer interfaces rem
   - Credit: Anisa C · CC BY 2.0
 - **12–24s** — Animate only line reveals and state changes in the original evidence diagram.
   - On screen: Now: In September 2025, CFDA and Rockefeller Center announced public NYFW streams at the Rink and Channel Gardens, supported by Genesys.
-  - Credit: Graphic © Rayven-Nikkita Collins; sources in claim ledger
+  - Credit: Graphic © RN Collins; sources in claim ledger
 - **24–36s** — Animate only line reveals and state changes in the original evidence diagram.
   - On screen: Next: No equivalent public-screen partnership for September 2026 is assumed until an organizer or venue publishes one.
-  - Credit: Graphic © Rayven-Nikkita Collins; sources in claim ledger
+  - Credit: Graphic © RN Collins; sources in claim ledger
 
 ## Pinterest
 
-- New York — The sidewalk becomes a screen — /assets/evidence/new-york-day-4.svg — Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+- New York — The sidewalk becomes a screen — /assets/evidence/new-york-day-4.svg — Graphic: RN Collins; based on the package claim ledger
 - Circulation is infrastructure — /assets/media/nyc-fashion-week.jpg — Anisa C · CC BY 2.0; city context only
 
 ## YouTube visual timeline

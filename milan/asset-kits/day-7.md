@@ -18,19 +18,19 @@ Protected invitations, films, backstage photography and organizer interfaces rem
 2. **mechanism** — /assets/evidence/milan-day-7.svg
    - Crop: detail crop 3; preserve labels and footer credit
    - Caption: CNMI’s live gallery and video surfaces preserve selected official images and moving-image records, but discovery does not equal permission to reproduce.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Milan day 7, Made in Italy needs a memory system; mechanism view.
 
 3. **operator** — /assets/evidence/milan-day-7.svg
    - Crop: full diagram; preserve labels and footer credit
    - Caption: No complete public, rights-cleared archive of every Milan show, worker, venue, invitation, technical credit and commercial outcome was located.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Milan day 7, Made in Italy needs a memory system; operator view.
 
 4. **record** — /assets/evidence/milan-day-7.svg
    - Crop: detail crop 2; preserve labels and footer credit
    - Caption: Italy’s public archive and museum surfaces, Modateca Deanna and Politecnico di Milano preserve different slices of fashion knowledge: records, objects, textiles and research.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Milan day 7, Made in Italy needs a memory system; record view.
 
 5. **counterpoint** — /assets/media/milan-fashion-week.jpg
@@ -42,13 +42,13 @@ Protected invitations, films, backstage photography and organizer interfaces rem
 6. **future test** — /assets/evidence/milan-day-7.svg
    - Crop: detail crop 1; preserve labels and footer credit
    - Caption: No complete public, rights-cleared archive of every Milan show, worker, venue, invitation, technical credit and commercial outcome was located.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Milan day 7, Made in Italy needs a memory system; future test view.
 
 7. **rights boundary** — /assets/evidence/milan-day-7.svg
    - Crop: full diagram; preserve labels and footer credit
    - Caption: Italy’s public archive and museum surfaces, Modateca Deanna and Politecnico di Milano preserve different slices of fashion knowledge: records, objects, textiles and research.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Milan day 7, Made in Italy needs a memory system; rights boundary view.
 
 8. **closing question** — /assets/media/milan-fashion-week.jpg
@@ -68,19 +68,19 @@ Protected invitations, films, backstage photography and organizer interfaces rem
 2. **rights boundary** — /assets/evidence/milan-day-7.svg
    - Crop: alternate detail crop; preserve labels and footer credit
    - Caption: CNMI’s live gallery and video surfaces preserve selected official images and moving-image records, but discovery does not equal permission to reproduce.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Milan day 7, Made in Italy needs a memory system; mechanism view.
 
 3. **future test** — /assets/evidence/milan-day-7.svg
    - Crop: alternate wide crop; preserve labels and footer credit
    - Caption: Italy’s public archive and museum surfaces, Modateca Deanna and Politecnico di Milano preserve different slices of fashion knowledge: records, objects, textiles and research.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Milan day 7, Made in Italy needs a memory system; operator view.
 
 4. **counterpoint** — /assets/evidence/milan-day-7.svg
    - Crop: alternate detail crop; preserve labels and footer credit
    - Caption: No complete public, rights-cleared archive of every Milan show, worker, venue, invitation, technical credit and commercial outcome was located.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Milan day 7, Made in Italy needs a memory system; record view.
 
 5. **record** — /assets/media/milan-fashion-week.jpg
@@ -92,13 +92,13 @@ Protected invitations, films, backstage photography and organizer interfaces rem
 6. **operator** — /assets/evidence/milan-day-7.svg
    - Crop: alternate detail crop; preserve labels and footer credit
    - Caption: Italy’s public archive and museum surfaces, Modateca Deanna and Politecnico di Milano preserve different slices of fashion knowledge: records, objects, textiles and research.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Milan day 7, Made in Italy needs a memory system; future test view.
 
 7. **mechanism** — /assets/evidence/milan-day-7.svg
    - Crop: alternate wide crop; preserve labels and footer credit
    - Caption: No complete public, rights-cleared archive of every Milan show, worker, venue, invitation, technical credit and commercial outcome was located.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Milan day 7, Made in Italy needs a memory system; rights boundary view.
 
 8. **threshold** — /assets/media/milan-fashion-week.jpg
@@ -114,14 +114,14 @@ Protected invitations, films, backstage photography and organizer interfaces rem
   - Credit: br1dotcom · CC BY-SA 2.0
 - **12–24s** — Animate only line reveals and state changes in the original evidence diagram.
   - On screen: Now: CNMI’s live gallery and video surfaces preserve selected official images and moving-image records, but discovery does not equal permission to reproduce.
-  - Credit: Graphic © Rayven-Nikkita Collins; sources in claim ledger
+  - Credit: Graphic © RN Collins; sources in claim ledger
 - **24–36s** — Animate only line reveals and state changes in the original evidence diagram.
   - On screen: Next: No complete public, rights-cleared archive of every Milan show, worker, venue, invitation, technical credit and commercial outcome was located.
-  - Credit: Graphic © Rayven-Nikkita Collins; sources in claim ledger
+  - Credit: Graphic © RN Collins; sources in claim ledger
 
 ## Pinterest
 
-- Milan — Made in Italy needs a memory system — /assets/evidence/milan-day-7.svg — Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+- Milan — Made in Italy needs a memory system — /assets/evidence/milan-day-7.svg — Graphic: RN Collins; based on the package claim ledger
 - Memory is infrastructure — /assets/media/milan-fashion-week.jpg — br1dotcom · CC BY-SA 2.0; city context only
 
 ## YouTube visual timeline

@@ -18,19 +18,19 @@ Protected invitations, films, backstage photography and organizer interfaces rem
 2. **mechanism** — /assets/evidence/new-york-day-3.svg
    - Crop: detail crop 3; preserve labels and footer credit
    - Caption: The official 2026 schedule announcement names formats and participants but does not disclose the metadata or image-delivery stack used by each brand.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for New York day 3, The photograph becomes inventory; mechanism view.
 
 3. **operator** — /assets/evidence/new-york-day-3.svg
    - Crop: full diagram; preserve labels and footer credit
    - Caption: A future common image or metadata standard for official-schedule participants is not established by the public organizer records reviewed.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for New York day 3, The photograph becomes inventory; operator view.
 
 4. **record** — /assets/evidence/new-york-day-3.svg
    - Crop: detail crop 2; preserve labels and footer credit
    - Caption: RUNWAY360 was specified in 2020 to hold brand storytelling, press kits, show images and product images on modular designer pages.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for New York day 3, The photograph becomes inventory; record view.
 
 5. **counterpoint** — /assets/media/nyc-fashion-week.jpg
@@ -42,13 +42,13 @@ Protected invitations, films, backstage photography and organizer interfaces rem
 6. **future test** — /assets/evidence/new-york-day-3.svg
    - Crop: detail crop 1; preserve labels and footer credit
    - Caption: A future common image or metadata standard for official-schedule participants is not established by the public organizer records reviewed.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for New York day 3, The photograph becomes inventory; future test view.
 
 7. **rights boundary** — /assets/evidence/new-york-day-3.svg
    - Crop: full diagram; preserve labels and footer credit
    - Caption: RUNWAY360 was specified in 2020 to hold brand storytelling, press kits, show images and product images on modular designer pages.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for New York day 3, The photograph becomes inventory; rights boundary view.
 
 8. **closing question** — /assets/media/nyc-fashion-week.jpg
@@ -68,19 +68,19 @@ Protected invitations, films, backstage photography and organizer interfaces rem
 2. **rights boundary** — /assets/evidence/new-york-day-3.svg
    - Crop: alternate detail crop; preserve labels and footer credit
    - Caption: The official 2026 schedule announcement names formats and participants but does not disclose the metadata or image-delivery stack used by each brand.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for New York day 3, The photograph becomes inventory; mechanism view.
 
 3. **future test** — /assets/evidence/new-york-day-3.svg
    - Crop: alternate wide crop; preserve labels and footer credit
    - Caption: RUNWAY360 was specified in 2020 to hold brand storytelling, press kits, show images and product images on modular designer pages.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for New York day 3, The photograph becomes inventory; operator view.
 
 4. **counterpoint** — /assets/evidence/new-york-day-3.svg
    - Crop: alternate detail crop; preserve labels and footer credit
    - Caption: A future common image or metadata standard for official-schedule participants is not established by the public organizer records reviewed.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for New York day 3, The photograph becomes inventory; record view.
 
 5. **record** — /assets/media/nyc-fashion-week.jpg
@@ -92,13 +92,13 @@ Protected invitations, films, backstage photography and organizer interfaces rem
 6. **operator** — /assets/evidence/new-york-day-3.svg
    - Crop: alternate detail crop; preserve labels and footer credit
    - Caption: RUNWAY360 was specified in 2020 to hold brand storytelling, press kits, show images and product images on modular designer pages.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for New York day 3, The photograph becomes inventory; future test view.
 
 7. **mechanism** — /assets/evidence/new-york-day-3.svg
    - Crop: alternate wide crop; preserve labels and footer credit
    - Caption: A future common image or metadata standard for official-schedule participants is not established by the public organizer records reviewed.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for New York day 3, The photograph becomes inventory; rights boundary view.
 
 8. **threshold** — /assets/media/nyc-fashion-week.jpg
@@ -114,14 +114,14 @@ Protected invitations, films, backstage photography and organizer interfaces rem
   - Credit: Anisa C · CC BY 2.0
 - **12–24s** — Animate only line reveals and state changes in the original evidence diagram.
   - On screen: Now: The official 2026 schedule announcement names formats and participants but does not disclose the metadata or image-delivery stack used by each brand.
-  - Credit: Graphic © Rayven-Nikkita Collins; sources in claim ledger
+  - Credit: Graphic © RN Collins; sources in claim ledger
 - **24–36s** — Animate only line reveals and state changes in the original evidence diagram.
   - On screen: Next: A future common image or metadata standard for official-schedule participants is not established by the public organizer records reviewed.
-  - Credit: Graphic © Rayven-Nikkita Collins; sources in claim ledger
+  - Credit: Graphic © RN Collins; sources in claim ledger
 
 ## Pinterest
 
-- New York — The photograph becomes inventory — /assets/evidence/new-york-day-3.svg — Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+- New York — The photograph becomes inventory — /assets/evidence/new-york-day-3.svg — Graphic: RN Collins; based on the package claim ledger
 - Capture is infrastructure — /assets/media/nyc-fashion-week.jpg — Anisa C · CC BY 2.0; city context only
 
 ## YouTube visual timeline
