@@ -18,19 +18,19 @@ Protected invitations, films, backstage photography and organizer interfaces rem
 2. **mechanism** — /assets/evidence/paris-day-2.svg
    - Crop: detail crop 3; preserve labels and footer credit
    - Caption: Municipal event rules form one public layer, but they do not disclose a named show’s lighting, power, scenic, accessibility or teardown plan.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Paris day 2, The monument becomes a machine; mechanism view.
 
 3. **operator** — /assets/evidence/paris-day-2.svg
    - Crop: full diagram; preserve labels and footer credit
    - Caption: Venue contracts, permits, suppliers and technical drawings remain show-by-show reporting assignments unless a house, venue or authority publishes them.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Paris day 2, The monument becomes a machine; operator view.
 
 4. **record** — /assets/evidence/paris-day-2.svg
    - Crop: detail crop 2; preserve labels and footer credit
    - Caption: Paris Fashion Week is distributed across house-selected locations; the FHCM calendar specifies physical and digital formats rather than one permanent runway.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Paris day 2, The monument becomes a machine; record view.
 
 5. **counterpoint** — /assets/media/paris-fashion-week.jpg
@@ -42,13 +42,13 @@ Protected invitations, films, backstage photography and organizer interfaces rem
 6. **future test** — /assets/evidence/paris-day-2.svg
    - Crop: detail crop 1; preserve labels and footer credit
    - Caption: Venue contracts, permits, suppliers and technical drawings remain show-by-show reporting assignments unless a house, venue or authority publishes them.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Paris day 2, The monument becomes a machine; future test view.
 
 7. **rights boundary** — /assets/evidence/paris-day-2.svg
    - Crop: full diagram; preserve labels and footer credit
    - Caption: Paris Fashion Week is distributed across house-selected locations; the FHCM calendar specifies physical and digital formats rather than one permanent runway.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Paris day 2, The monument becomes a machine; rights boundary view.
 
 8. **closing question** — /assets/media/paris-fashion-week.jpg
@@ -68,19 +68,19 @@ Protected invitations, films, backstage photography and organizer interfaces rem
 2. **rights boundary** — /assets/evidence/paris-day-2.svg
    - Crop: alternate detail crop; preserve labels and footer credit
    - Caption: Municipal event rules form one public layer, but they do not disclose a named show’s lighting, power, scenic, accessibility or teardown plan.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Paris day 2, The monument becomes a machine; mechanism view.
 
 3. **future test** — /assets/evidence/paris-day-2.svg
    - Crop: alternate wide crop; preserve labels and footer credit
    - Caption: Paris Fashion Week is distributed across house-selected locations; the FHCM calendar specifies physical and digital formats rather than one permanent runway.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Paris day 2, The monument becomes a machine; operator view.
 
 4. **counterpoint** — /assets/evidence/paris-day-2.svg
    - Crop: alternate detail crop; preserve labels and footer credit
    - Caption: Venue contracts, permits, suppliers and technical drawings remain show-by-show reporting assignments unless a house, venue or authority publishes them.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Paris day 2, The monument becomes a machine; record view.
 
 5. **record** — /assets/media/paris-fashion-week.jpg
@@ -92,13 +92,13 @@ Protected invitations, films, backstage photography and organizer interfaces rem
 6. **operator** — /assets/evidence/paris-day-2.svg
    - Crop: alternate detail crop; preserve labels and footer credit
    - Caption: Paris Fashion Week is distributed across house-selected locations; the FHCM calendar specifies physical and digital formats rather than one permanent runway.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Paris day 2, The monument becomes a machine; future test view.
 
 7. **mechanism** — /assets/evidence/paris-day-2.svg
    - Crop: alternate wide crop; preserve labels and footer credit
    - Caption: Venue contracts, permits, suppliers and technical drawings remain show-by-show reporting assignments unless a house, venue or authority publishes them.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Paris day 2, The monument becomes a machine; rights boundary view.
 
 8. **threshold** — /assets/media/paris-fashion-week.jpg
@@ -114,14 +114,14 @@ Protected invitations, films, backstage photography and organizer interfaces rem
   - Credit: Kooyuh · CC BY-SA 4.0
 - **12–24s** — Animate only line reveals and state changes in the original evidence diagram.
   - On screen: Now: Municipal event rules form one public layer, but they do not disclose a named show’s lighting, power, scenic, accessibility or teardown plan.
-  - Credit: Graphic © Rayven-Nikkita Collins; sources in claim ledger
+  - Credit: Graphic © RN Collins; sources in claim ledger
 - **24–36s** — Animate only line reveals and state changes in the original evidence diagram.
   - On screen: Next: Venue contracts, permits, suppliers and technical drawings remain show-by-show reporting assignments unless a house, venue or authority publishes them.
-  - Credit: Graphic © Rayven-Nikkita Collins; sources in claim ledger
+  - Credit: Graphic © RN Collins; sources in claim ledger
 
 ## Pinterest
 
-- Paris — The monument becomes a machine — /assets/evidence/paris-day-2.svg — Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+- Paris — The monument becomes a machine — /assets/evidence/paris-day-2.svg — Graphic: RN Collins; based on the package claim ledger
 - Stage is infrastructure — /assets/media/paris-fashion-week.jpg — Kooyuh · CC BY-SA 4.0; city context only
 
 ## YouTube visual timeline

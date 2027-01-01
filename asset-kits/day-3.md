@@ -18,19 +18,19 @@ Protected invitations, films, backstage photography and organizer interfaces rem
 2. **mechanism** — /assets/evidence/london-day-3.svg
    - Crop: detail crop 3; preserve labels and footer credit
    - Caption: The official London Fashion Week platform combines event pages with designer-controlled films and BFC video channels, making moving image part of the event’s attributable public record rather than an after-the-fact add-on.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for London day 3, The camera writes the collection; mechanism view.
 
 3. **operator** — /assets/evidence/london-day-3.svg
    - Crop: full diagram; preserve labels and footer credit
    - Caption: The bounded search in G-FUTURE-07 did not establish a documented BFC deployment of generative image production; search and classification are not mislabeled as generation.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for London day 3, The camera writes the collection; operator view.
 
 4. **record** — /assets/evidence/london-day-3.svg
    - Crop: detail crop 2; preserve labels and footer credit
    - Caption: Runway photography and broadcast do more than document a collection: their framing helps establish the version that circulates and survives.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for London day 3, The camera writes the collection; record view.
 
 5. **counterpoint** — /assets/media/london-fashion-week.jpg
@@ -42,13 +42,13 @@ Protected invitations, films, backstage photography and organizer interfaces rem
 6. **future test** — /assets/evidence/london-day-3.svg
    - Crop: detail crop 1; preserve labels and footer credit
    - Caption: The bounded search in G-FUTURE-07 did not establish a documented BFC deployment of generative image production; search and classification are not mislabeled as generation.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for London day 3, The camera writes the collection; future test view.
 
 7. **rights boundary** — /assets/evidence/london-day-3.svg
    - Crop: full diagram; preserve labels and footer credit
    - Caption: Runway photography and broadcast do more than document a collection: their framing helps establish the version that circulates and survives.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for London day 3, The camera writes the collection; rights boundary view.
 
 8. **closing question** — /assets/media/london-fashion-week.jpg
@@ -68,19 +68,19 @@ Protected invitations, films, backstage photography and organizer interfaces rem
 2. **rights boundary** — /assets/evidence/london-day-3.svg
    - Crop: alternate detail crop; preserve labels and footer credit
    - Caption: The official London Fashion Week platform combines event pages with designer-controlled films and BFC video channels, making moving image part of the event’s attributable public record rather than an after-the-fact add-on.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for London day 3, The camera writes the collection; mechanism view.
 
 3. **future test** — /assets/evidence/london-day-3.svg
    - Crop: alternate wide crop; preserve labels and footer credit
    - Caption: Runway photography and broadcast do more than document a collection: their framing helps establish the version that circulates and survives.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for London day 3, The camera writes the collection; operator view.
 
 4. **counterpoint** — /assets/evidence/london-day-3.svg
    - Crop: alternate detail crop; preserve labels and footer credit
    - Caption: The bounded search in G-FUTURE-07 did not establish a documented BFC deployment of generative image production; search and classification are not mislabeled as generation.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for London day 3, The camera writes the collection; record view.
 
 5. **record** — /assets/media/london-fashion-week.jpg
@@ -92,13 +92,13 @@ Protected invitations, films, backstage photography and organizer interfaces rem
 6. **operator** — /assets/evidence/london-day-3.svg
    - Crop: alternate detail crop; preserve labels and footer credit
    - Caption: Runway photography and broadcast do more than document a collection: their framing helps establish the version that circulates and survives.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for London day 3, The camera writes the collection; future test view.
 
 7. **mechanism** — /assets/evidence/london-day-3.svg
    - Crop: alternate wide crop; preserve labels and footer credit
    - Caption: The bounded search in G-FUTURE-07 did not establish a documented BFC deployment of generative image production; search and classification are not mislabeled as generation.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for London day 3, The camera writes the collection; rights boundary view.
 
 8. **threshold** — /assets/media/london-fashion-week.jpg
@@ -114,14 +114,14 @@ Protected invitations, films, backstage photography and organizer interfaces rem
   - Credit: Knox387 · CC BY-SA 3.0
 - **12–24s** — Animate only line reveals and state changes in the original evidence diagram.
   - On screen: Now: The official London Fashion Week platform combines event pages with designer-controlled films and BFC video channels, making moving image part of the event’s attributable public record rather than an after-the-fact add-on.
-  - Credit: Graphic © Rayven-Nikkita Collins; sources in claim ledger
+  - Credit: Graphic © RN Collins; sources in claim ledger
 - **24–36s** — Animate only line reveals and state changes in the original evidence diagram.
   - On screen: Next: The bounded search in G-FUTURE-07 did not establish a documented BFC deployment of generative image production; search and classification are not mislabeled as generation.
-  - Credit: Graphic © Rayven-Nikkita Collins; sources in claim ledger
+  - Credit: Graphic © RN Collins; sources in claim ledger
 
 ## Pinterest
 
-- London — The camera writes the collection — /assets/evidence/london-day-3.svg — Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+- London — The camera writes the collection — /assets/evidence/london-day-3.svg — Graphic: RN Collins; based on the package claim ledger
 - Capture is infrastructure — /assets/media/london-fashion-week.jpg — Knox387 · CC BY-SA 3.0; city context only
 
 ## YouTube visual timeline

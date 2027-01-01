@@ -18,19 +18,19 @@ Protected invitations, films, backstage photography and organizer interfaces rem
 2. **mechanism** — /assets/evidence/new-york-day-1.svg
    - Crop: detail crop 3; preserve labels and footer credit
    - Caption: The CFDA says it acquired the Fashion Calendar in 2014, owns and organizes the official schedule, and uses a formal inclusion application.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for New York day 1, The calendar is a control surface; mechanism view.
 
 3. **operator** — /assets/evidence/new-york-day-1.svg
    - Crop: full diagram; preserve labels and footer credit
    - Caption: Beyond the announced September 2026 dates and preliminary lineup, no later official schedule architecture is treated here as settled.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for New York day 1, The calendar is a control surface; operator view.
 
 4. **record** — /assets/evidence/new-york-day-1.svg
    - Crop: detail crop 2; preserve labels and footer credit
    - Caption: A CFDA history note dates Ruth Finley’s Fashion Calendar to 1945; its scarce resource was not a seat but coordinated industry time.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for New York day 1, The calendar is a control surface; record view.
 
 5. **counterpoint** — /assets/media/nyc-fashion-week.jpg
@@ -42,13 +42,13 @@ Protected invitations, films, backstage photography and organizer interfaces rem
 6. **future test** — /assets/evidence/new-york-day-1.svg
    - Crop: detail crop 1; preserve labels and footer credit
    - Caption: Beyond the announced September 2026 dates and preliminary lineup, no later official schedule architecture is treated here as settled.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for New York day 1, The calendar is a control surface; future test view.
 
 7. **rights boundary** — /assets/evidence/new-york-day-1.svg
    - Crop: full diagram; preserve labels and footer credit
    - Caption: A CFDA history note dates Ruth Finley’s Fashion Calendar to 1945; its scarce resource was not a seat but coordinated industry time.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for New York day 1, The calendar is a control surface; rights boundary view.
 
 8. **closing question** — /assets/media/nyc-fashion-week.jpg
@@ -68,19 +68,19 @@ Protected invitations, films, backstage photography and organizer interfaces rem
 2. **rights boundary** — /assets/evidence/new-york-day-1.svg
    - Crop: alternate detail crop; preserve labels and footer credit
    - Caption: The CFDA says it acquired the Fashion Calendar in 2014, owns and organizes the official schedule, and uses a formal inclusion application.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for New York day 1, The calendar is a control surface; mechanism view.
 
 3. **future test** — /assets/evidence/new-york-day-1.svg
    - Crop: alternate wide crop; preserve labels and footer credit
    - Caption: A CFDA history note dates Ruth Finley’s Fashion Calendar to 1945; its scarce resource was not a seat but coordinated industry time.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for New York day 1, The calendar is a control surface; operator view.
 
 4. **counterpoint** — /assets/evidence/new-york-day-1.svg
    - Crop: alternate detail crop; preserve labels and footer credit
    - Caption: Beyond the announced September 2026 dates and preliminary lineup, no later official schedule architecture is treated here as settled.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for New York day 1, The calendar is a control surface; record view.
 
 5. **record** — /assets/media/nyc-fashion-week.jpg
@@ -92,13 +92,13 @@ Protected invitations, films, backstage photography and organizer interfaces rem
 6. **operator** — /assets/evidence/new-york-day-1.svg
    - Crop: alternate detail crop; preserve labels and footer credit
    - Caption: A CFDA history note dates Ruth Finley’s Fashion Calendar to 1945; its scarce resource was not a seat but coordinated industry time.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for New York day 1, The calendar is a control surface; future test view.
 
 7. **mechanism** — /assets/evidence/new-york-day-1.svg
    - Crop: alternate wide crop; preserve labels and footer credit
    - Caption: Beyond the announced September 2026 dates and preliminary lineup, no later official schedule architecture is treated here as settled.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for New York day 1, The calendar is a control surface; rights boundary view.
 
 8. **threshold** — /assets/media/nyc-fashion-week.jpg
@@ -114,14 +114,14 @@ Protected invitations, films, backstage photography and organizer interfaces rem
   - Credit: Anisa C · CC BY 2.0
 - **12–24s** — Animate only line reveals and state changes in the original evidence diagram.
   - On screen: Now: The CFDA says it acquired the Fashion Calendar in 2014, owns and organizes the official schedule, and uses a formal inclusion application.
-  - Credit: Graphic © Rayven-Nikkita Collins; sources in claim ledger
+  - Credit: Graphic © RN Collins; sources in claim ledger
 - **24–36s** — Animate only line reveals and state changes in the original evidence diagram.
   - On screen: Next: Beyond the announced September 2026 dates and preliminary lineup, no later official schedule architecture is treated here as settled.
-  - Credit: Graphic © Rayven-Nikkita Collins; sources in claim ledger
+  - Credit: Graphic © RN Collins; sources in claim ledger
 
 ## Pinterest
 
-- New York — The calendar is a control surface — /assets/evidence/new-york-day-1.svg — Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+- New York — The calendar is a control surface — /assets/evidence/new-york-day-1.svg — Graphic: RN Collins; based on the package claim ledger
 - Access is infrastructure — /assets/media/nyc-fashion-week.jpg — Anisa C · CC BY 2.0; city context only
 
 ## YouTube visual timeline

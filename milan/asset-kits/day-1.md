@@ -18,19 +18,19 @@ Protected invitations, films, backstage photography and organizer interfaces rem
 2. **mechanism** — /assets/evidence/milan-day-1.svg
    - Crop: detail crop 3; preserve labels and footer credit
    - Caption: Accreditation, calendar, app and organizer brand control form one public access layer, but invitations remain issued by individual event hosts.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Milan day 1, The invitation is also a trademark; mechanism view.
 
 3. **operator** — /assets/evidence/milan-day-1.svg
    - Crop: full diagram; preserve labels and footer credit
    - Caption: No public organizer record reviewed establishes the guest-list software, identity checks or security stack for the next edition.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Milan day 1, The invitation is also a trademark; operator view.
 
 4. **record** — /assets/evidence/milan-day-1.svg
    - Crop: detail crop 2; preserve labels and footer credit
    - Caption: CNMI describes itself as coordinating Italian fashion and publishes the official calendar; its live notice states events are invitation-only and that CNMI owns the Milano Fashion Week trademark.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Milan day 1, The invitation is also a trademark; record view.
 
 5. **counterpoint** — /assets/media/milan-fashion-week.jpg
@@ -42,13 +42,13 @@ Protected invitations, films, backstage photography and organizer interfaces rem
 6. **future test** — /assets/evidence/milan-day-1.svg
    - Crop: detail crop 1; preserve labels and footer credit
    - Caption: No public organizer record reviewed establishes the guest-list software, identity checks or security stack for the next edition.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Milan day 1, The invitation is also a trademark; future test view.
 
 7. **rights boundary** — /assets/evidence/milan-day-1.svg
    - Crop: full diagram; preserve labels and footer credit
    - Caption: CNMI describes itself as coordinating Italian fashion and publishes the official calendar; its live notice states events are invitation-only and that CNMI owns the Milano Fashion Week trademark.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Milan day 1, The invitation is also a trademark; rights boundary view.
 
 8. **closing question** — /assets/media/milan-fashion-week.jpg
@@ -68,19 +68,19 @@ Protected invitations, films, backstage photography and organizer interfaces rem
 2. **rights boundary** — /assets/evidence/milan-day-1.svg
    - Crop: alternate detail crop; preserve labels and footer credit
    - Caption: Accreditation, calendar, app and organizer brand control form one public access layer, but invitations remain issued by individual event hosts.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Milan day 1, The invitation is also a trademark; mechanism view.
 
 3. **future test** — /assets/evidence/milan-day-1.svg
    - Crop: alternate wide crop; preserve labels and footer credit
    - Caption: CNMI describes itself as coordinating Italian fashion and publishes the official calendar; its live notice states events are invitation-only and that CNMI owns the Milano Fashion Week trademark.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Milan day 1, The invitation is also a trademark; operator view.
 
 4. **counterpoint** — /assets/evidence/milan-day-1.svg
    - Crop: alternate detail crop; preserve labels and footer credit
    - Caption: No public organizer record reviewed establishes the guest-list software, identity checks or security stack for the next edition.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Milan day 1, The invitation is also a trademark; record view.
 
 5. **record** — /assets/media/milan-fashion-week.jpg
@@ -92,13 +92,13 @@ Protected invitations, films, backstage photography and organizer interfaces rem
 6. **operator** — /assets/evidence/milan-day-1.svg
    - Crop: alternate detail crop; preserve labels and footer credit
    - Caption: CNMI describes itself as coordinating Italian fashion and publishes the official calendar; its live notice states events are invitation-only and that CNMI owns the Milano Fashion Week trademark.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Milan day 1, The invitation is also a trademark; future test view.
 
 7. **mechanism** — /assets/evidence/milan-day-1.svg
    - Crop: alternate wide crop; preserve labels and footer credit
    - Caption: No public organizer record reviewed establishes the guest-list software, identity checks or security stack for the next edition.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Milan day 1, The invitation is also a trademark; rights boundary view.
 
 8. **threshold** — /assets/media/milan-fashion-week.jpg
@@ -114,14 +114,14 @@ Protected invitations, films, backstage photography and organizer interfaces rem
   - Credit: br1dotcom · CC BY-SA 2.0
 - **12–24s** — Animate only line reveals and state changes in the original evidence diagram.
   - On screen: Now: Accreditation, calendar, app and organizer brand control form one public access layer, but invitations remain issued by individual event hosts.
-  - Credit: Graphic © Rayven-Nikkita Collins; sources in claim ledger
+  - Credit: Graphic © RN Collins; sources in claim ledger
 - **24–36s** — Animate only line reveals and state changes in the original evidence diagram.
   - On screen: Next: No public organizer record reviewed establishes the guest-list software, identity checks or security stack for the next edition.
-  - Credit: Graphic © Rayven-Nikkita Collins; sources in claim ledger
+  - Credit: Graphic © RN Collins; sources in claim ledger
 
 ## Pinterest
 
-- Milan — The invitation is also a trademark — /assets/evidence/milan-day-1.svg — Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+- Milan — The invitation is also a trademark — /assets/evidence/milan-day-1.svg — Graphic: RN Collins; based on the package claim ledger
 - Access is infrastructure — /assets/media/milan-fashion-week.jpg — br1dotcom · CC BY-SA 2.0; city context only
 
 ## YouTube visual timeline

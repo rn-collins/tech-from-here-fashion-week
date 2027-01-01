@@ -18,19 +18,19 @@ Protected invitations, films, backstage photography and organizer interfaces rem
 2. **mechanism** — /assets/evidence/shanghai-day-1.svg
    - Crop: detail crop 3; preserve labels and footer credit
    - Caption: A public schedule is a navigation technology, not proof of admission: some entries have times and venues while invitation, credential and security rules remain separate.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Shanghai day 1, The schedule is an interface; mechanism view.
 
 3. **operator** — /assets/evidence/shanghai-day-1.svg
    - Crop: full diagram; preserve labels and footer credit
    - Caption: No reviewed public record establishes one universal guest-list, identity-verification or security stack for every Shanghai presentation.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Shanghai day 1, The schedule is an interface; operator view.
 
 4. **record** — /assets/evidence/shanghai-day-1.svg
    - Crop: detail crop 2; preserve labels and footer credit
    - Caption: Shanghai Fashion Week’s bilingual official schedule makes runway, trade fair and event layers addressable across dates, sessions and venues.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Shanghai day 1, The schedule is an interface; record view.
 
 5. **counterpoint** — /assets/media/shanghai-fashion-week.jpg
@@ -42,13 +42,13 @@ Protected invitations, films, backstage photography and organizer interfaces rem
 6. **future test** — /assets/evidence/shanghai-day-1.svg
    - Crop: detail crop 1; preserve labels and footer credit
    - Caption: No reviewed public record establishes one universal guest-list, identity-verification or security stack for every Shanghai presentation.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Shanghai day 1, The schedule is an interface; future test view.
 
 7. **rights boundary** — /assets/evidence/shanghai-day-1.svg
    - Crop: full diagram; preserve labels and footer credit
    - Caption: Shanghai Fashion Week’s bilingual official schedule makes runway, trade fair and event layers addressable across dates, sessions and venues.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Shanghai day 1, The schedule is an interface; rights boundary view.
 
 8. **closing question** — /assets/media/shanghai-fashion-week.jpg
@@ -68,19 +68,19 @@ Protected invitations, films, backstage photography and organizer interfaces rem
 2. **rights boundary** — /assets/evidence/shanghai-day-1.svg
    - Crop: alternate detail crop; preserve labels and footer credit
    - Caption: A public schedule is a navigation technology, not proof of admission: some entries have times and venues while invitation, credential and security rules remain separate.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Shanghai day 1, The schedule is an interface; mechanism view.
 
 3. **future test** — /assets/evidence/shanghai-day-1.svg
    - Crop: alternate wide crop; preserve labels and footer credit
    - Caption: Shanghai Fashion Week’s bilingual official schedule makes runway, trade fair and event layers addressable across dates, sessions and venues.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Shanghai day 1, The schedule is an interface; operator view.
 
 4. **counterpoint** — /assets/evidence/shanghai-day-1.svg
    - Crop: alternate detail crop; preserve labels and footer credit
    - Caption: No reviewed public record establishes one universal guest-list, identity-verification or security stack for every Shanghai presentation.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Shanghai day 1, The schedule is an interface; record view.
 
 5. **record** — /assets/media/shanghai-fashion-week.jpg
@@ -92,13 +92,13 @@ Protected invitations, films, backstage photography and organizer interfaces rem
 6. **operator** — /assets/evidence/shanghai-day-1.svg
    - Crop: alternate detail crop; preserve labels and footer credit
    - Caption: Shanghai Fashion Week’s bilingual official schedule makes runway, trade fair and event layers addressable across dates, sessions and venues.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Shanghai day 1, The schedule is an interface; future test view.
 
 7. **mechanism** — /assets/evidence/shanghai-day-1.svg
    - Crop: alternate wide crop; preserve labels and footer credit
    - Caption: No reviewed public record establishes one universal guest-list, identity-verification or security stack for every Shanghai presentation.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Shanghai day 1, The schedule is an interface; rights boundary view.
 
 8. **threshold** — /assets/media/shanghai-fashion-week.jpg
@@ -114,14 +114,14 @@ Protected invitations, films, backstage photography and organizer interfaces rem
   - Credit: 406618197yang · CC BY 4.0
 - **12–24s** — Animate only line reveals and state changes in the original evidence diagram.
   - On screen: Now: A public schedule is a navigation technology, not proof of admission: some entries have times and venues while invitation, credential and security rules remain separate.
-  - Credit: Graphic © Rayven-Nikkita Collins; sources in claim ledger
+  - Credit: Graphic © RN Collins; sources in claim ledger
 - **24–36s** — Animate only line reveals and state changes in the original evidence diagram.
   - On screen: Next: No reviewed public record establishes one universal guest-list, identity-verification or security stack for every Shanghai presentation.
-  - Credit: Graphic © Rayven-Nikkita Collins; sources in claim ledger
+  - Credit: Graphic © RN Collins; sources in claim ledger
 
 ## Pinterest
 
-- Shanghai — The schedule is an interface — /assets/evidence/shanghai-day-1.svg — Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+- Shanghai — The schedule is an interface — /assets/evidence/shanghai-day-1.svg — Graphic: RN Collins; based on the package claim ledger
 - Access is infrastructure — /assets/media/shanghai-fashion-week.jpg — 406618197yang · CC BY 4.0; city context only
 
 ## YouTube visual timeline

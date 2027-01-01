@@ -18,19 +18,19 @@ Protected invitations, films, backstage photography and organizer interfaces rem
 2. **mechanism** — /assets/evidence/copenhagen-day-7.svg
    - Crop: detail crop 3; preserve labels and footer credit
    - Caption: Policy evidence, show media, production records and museum objects travel under different access and reuse rules; no single archive currently joins them.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Copenhagen day 7, The archive keeps more than a look; mechanism view.
 
 3. **operator** — /assets/evidence/copenhagen-day-7.svg
    - Crop: full diagram; preserve labels and footer credit
    - Caption: No complete public record was located for every CPHFW show’s invitations, crew credits, production data, screening evidence, media rights, product records and long-term preservation.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Copenhagen day 7, The archive keeps more than a look; operator view.
 
 4. **record** — /assets/evidence/copenhagen-day-7.svg
    - Crop: detail crop 2; preserve labels and footer credit
    - Caption: CPHFW retains schedule, framework, article and reporting surfaces while Designmuseum Danmark preserves fashion and textiles through collection-based interpretation.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Copenhagen day 7, The archive keeps more than a look; record view.
 
 5. **counterpoint** — /assets/media/copenhagen-fashion-week.jpg
@@ -42,13 +42,13 @@ Protected invitations, films, backstage photography and organizer interfaces rem
 6. **future test** — /assets/evidence/copenhagen-day-7.svg
    - Crop: detail crop 1; preserve labels and footer credit
    - Caption: No complete public record was located for every CPHFW show’s invitations, crew credits, production data, screening evidence, media rights, product records and long-term preservation.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Copenhagen day 7, The archive keeps more than a look; future test view.
 
 7. **rights boundary** — /assets/evidence/copenhagen-day-7.svg
    - Crop: full diagram; preserve labels and footer credit
    - Caption: CPHFW retains schedule, framework, article and reporting surfaces while Designmuseum Danmark preserves fashion and textiles through collection-based interpretation.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Copenhagen day 7, The archive keeps more than a look; rights boundary view.
 
 8. **closing question** — /assets/media/copenhagen-fashion-week.jpg
@@ -68,19 +68,19 @@ Protected invitations, films, backstage photography and organizer interfaces rem
 2. **rights boundary** — /assets/evidence/copenhagen-day-7.svg
    - Crop: alternate detail crop; preserve labels and footer credit
    - Caption: Policy evidence, show media, production records and museum objects travel under different access and reuse rules; no single archive currently joins them.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Copenhagen day 7, The archive keeps more than a look; mechanism view.
 
 3. **future test** — /assets/evidence/copenhagen-day-7.svg
    - Crop: alternate wide crop; preserve labels and footer credit
    - Caption: CPHFW retains schedule, framework, article and reporting surfaces while Designmuseum Danmark preserves fashion and textiles through collection-based interpretation.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Copenhagen day 7, The archive keeps more than a look; operator view.
 
 4. **counterpoint** — /assets/evidence/copenhagen-day-7.svg
    - Crop: alternate detail crop; preserve labels and footer credit
    - Caption: No complete public record was located for every CPHFW show’s invitations, crew credits, production data, screening evidence, media rights, product records and long-term preservation.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Copenhagen day 7, The archive keeps more than a look; record view.
 
 5. **record** — /assets/media/copenhagen-fashion-week.jpg
@@ -92,13 +92,13 @@ Protected invitations, films, backstage photography and organizer interfaces rem
 6. **operator** — /assets/evidence/copenhagen-day-7.svg
    - Crop: alternate detail crop; preserve labels and footer credit
    - Caption: CPHFW retains schedule, framework, article and reporting surfaces while Designmuseum Danmark preserves fashion and textiles through collection-based interpretation.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Copenhagen day 7, The archive keeps more than a look; future test view.
 
 7. **mechanism** — /assets/evidence/copenhagen-day-7.svg
    - Crop: alternate wide crop; preserve labels and footer credit
    - Caption: No complete public record was located for every CPHFW show’s invitations, crew credits, production data, screening evidence, media rights, product records and long-term preservation.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Copenhagen day 7, The archive keeps more than a look; rights boundary view.
 
 8. **threshold** — /assets/media/copenhagen-fashion-week.jpg
@@ -114,14 +114,14 @@ Protected invitations, films, backstage photography and organizer interfaces rem
   - Credit: Scandinavian Academy of Fashion Design · CC BY-SA 4.0
 - **12–24s** — Animate only line reveals and state changes in the original evidence diagram.
   - On screen: Now: Policy evidence, show media, production records and museum objects travel under different access and reuse rules; no single archive currently joins them.
-  - Credit: Graphic © Rayven-Nikkita Collins; sources in claim ledger
+  - Credit: Graphic © RN Collins; sources in claim ledger
 - **24–36s** — Animate only line reveals and state changes in the original evidence diagram.
   - On screen: Next: No complete public record was located for every CPHFW show’s invitations, crew credits, production data, screening evidence, media rights, product records and long-term preservation.
-  - Credit: Graphic © Rayven-Nikkita Collins; sources in claim ledger
+  - Credit: Graphic © RN Collins; sources in claim ledger
 
 ## Pinterest
 
-- Copenhagen — The archive keeps more than a look — /assets/evidence/copenhagen-day-7.svg — Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+- Copenhagen — The archive keeps more than a look — /assets/evidence/copenhagen-day-7.svg — Graphic: RN Collins; based on the package claim ledger
 - Memory is infrastructure — /assets/media/copenhagen-fashion-week.jpg — Scandinavian Academy of Fashion Design · CC BY-SA 4.0; city context only
 
 ## YouTube visual timeline

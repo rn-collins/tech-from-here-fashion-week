@@ -18,19 +18,19 @@ Protected invitations, films, backstage photography and organizer interfaces rem
 2. **mechanism** — /assets/evidence/shanghai-day-2.svg
    - Crop: detail crop 3; preserve labels and footer credit
    - Caption: The municipal SS2026 notice describes Xintiandi’s main stages as modular structures with a dynamic visual system; this is an official programme claim, not an independent engineering audit.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Shanghai day 2, The factory becomes a fashion city; mechanism view.
 
 3. **operator** — /assets/evidence/shanghai-day-2.svg
    - Crop: full diagram; preserve labels and footer credit
    - Caption: Show-level contracts, permits, power, rigging, accessibility plans, suppliers and technical drawings remain unverified unless a venue, producer or authority releases them.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Shanghai day 2, The factory becomes a fashion city; operator view.
 
 4. **record** — /assets/evidence/shanghai-day-2.svg
    - Crop: detail crop 2; preserve labels and footer credit
    - Caption: Shanghai’s fashion geography includes converted textile infrastructure: the municipal record traces the International Fashion Center from a 1920s–30s mill to a renovated fashion complex.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Shanghai day 2, The factory becomes a fashion city; record view.
 
 5. **counterpoint** — /assets/media/shanghai-fashion-week.jpg
@@ -42,13 +42,13 @@ Protected invitations, films, backstage photography and organizer interfaces rem
 6. **future test** — /assets/evidence/shanghai-day-2.svg
    - Crop: detail crop 1; preserve labels and footer credit
    - Caption: Show-level contracts, permits, power, rigging, accessibility plans, suppliers and technical drawings remain unverified unless a venue, producer or authority releases them.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Shanghai day 2, The factory becomes a fashion city; future test view.
 
 7. **rights boundary** — /assets/evidence/shanghai-day-2.svg
    - Crop: full diagram; preserve labels and footer credit
    - Caption: Shanghai’s fashion geography includes converted textile infrastructure: the municipal record traces the International Fashion Center from a 1920s–30s mill to a renovated fashion complex.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Shanghai day 2, The factory becomes a fashion city; rights boundary view.
 
 8. **closing question** — /assets/media/shanghai-fashion-week.jpg
@@ -68,19 +68,19 @@ Protected invitations, films, backstage photography and organizer interfaces rem
 2. **rights boundary** — /assets/evidence/shanghai-day-2.svg
    - Crop: alternate detail crop; preserve labels and footer credit
    - Caption: The municipal SS2026 notice describes Xintiandi’s main stages as modular structures with a dynamic visual system; this is an official programme claim, not an independent engineering audit.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Shanghai day 2, The factory becomes a fashion city; mechanism view.
 
 3. **future test** — /assets/evidence/shanghai-day-2.svg
    - Crop: alternate wide crop; preserve labels and footer credit
    - Caption: Shanghai’s fashion geography includes converted textile infrastructure: the municipal record traces the International Fashion Center from a 1920s–30s mill to a renovated fashion complex.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Shanghai day 2, The factory becomes a fashion city; operator view.
 
 4. **counterpoint** — /assets/evidence/shanghai-day-2.svg
    - Crop: alternate detail crop; preserve labels and footer credit
    - Caption: Show-level contracts, permits, power, rigging, accessibility plans, suppliers and technical drawings remain unverified unless a venue, producer or authority releases them.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Shanghai day 2, The factory becomes a fashion city; record view.
 
 5. **record** — /assets/media/shanghai-fashion-week.jpg
@@ -92,13 +92,13 @@ Protected invitations, films, backstage photography and organizer interfaces rem
 6. **operator** — /assets/evidence/shanghai-day-2.svg
    - Crop: alternate detail crop; preserve labels and footer credit
    - Caption: Shanghai’s fashion geography includes converted textile infrastructure: the municipal record traces the International Fashion Center from a 1920s–30s mill to a renovated fashion complex.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Shanghai day 2, The factory becomes a fashion city; future test view.
 
 7. **mechanism** — /assets/evidence/shanghai-day-2.svg
    - Crop: alternate wide crop; preserve labels and footer credit
    - Caption: Show-level contracts, permits, power, rigging, accessibility plans, suppliers and technical drawings remain unverified unless a venue, producer or authority releases them.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Shanghai day 2, The factory becomes a fashion city; rights boundary view.
 
 8. **threshold** — /assets/media/shanghai-fashion-week.jpg
@@ -114,14 +114,14 @@ Protected invitations, films, backstage photography and organizer interfaces rem
   - Credit: 406618197yang · CC BY 4.0
 - **12–24s** — Animate only line reveals and state changes in the original evidence diagram.
   - On screen: Now: The municipal SS2026 notice describes Xintiandi’s main stages as modular structures with a dynamic visual system; this is an official programme claim, not an independent engineering audit.
-  - Credit: Graphic © Rayven-Nikkita Collins; sources in claim ledger
+  - Credit: Graphic © RN Collins; sources in claim ledger
 - **24–36s** — Animate only line reveals and state changes in the original evidence diagram.
   - On screen: Next: Show-level contracts, permits, power, rigging, accessibility plans, suppliers and technical drawings remain unverified unless a venue, producer or authority releases them.
-  - Credit: Graphic © Rayven-Nikkita Collins; sources in claim ledger
+  - Credit: Graphic © RN Collins; sources in claim ledger
 
 ## Pinterest
 
-- Shanghai — The factory becomes a fashion city — /assets/evidence/shanghai-day-2.svg — Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+- Shanghai — The factory becomes a fashion city — /assets/evidence/shanghai-day-2.svg — Graphic: RN Collins; based on the package claim ledger
 - Stage is infrastructure — /assets/media/shanghai-fashion-week.jpg — 406618197yang · CC BY 4.0; city context only
 
 ## YouTube visual timeline

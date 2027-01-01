@@ -18,19 +18,19 @@ Protected invitations, films, backstage photography and organizer interfaces rem
 2. **mechanism** — /assets/evidence/paris-day-5.svg
    - Crop: detail crop 3; preserve labels and footer credit
    - Caption: For the 2026 womenswear session, FHCM identifies Palais de Tokyo, an invitation-only digital version and The New Black as its technology provider.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Paris day 5, The showroom is a second runway; mechanism view.
 
 3. **operator** — /assets/evidence/paris-day-5.svg
    - Crop: full diagram; preserve labels and footer credit
    - Caption: The public showroom page does not reveal private buyer accounts, prices, order volumes, sell-through or participating brands’ downstream systems.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Paris day 5, The showroom is a second runway; operator view.
 
 4. **record** — /assets/evidence/paris-day-5.svg
    - Crop: detail crop 2; preserve labels and footer credit
    - Caption: FHCM says it has operated SPHERE since January 2020 to support selected emerging brands.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Paris day 5, The showroom is a second runway; record view.
 
 5. **counterpoint** — /assets/media/paris-fashion-week.jpg
@@ -42,13 +42,13 @@ Protected invitations, films, backstage photography and organizer interfaces rem
 6. **future test** — /assets/evidence/paris-day-5.svg
    - Crop: detail crop 1; preserve labels and footer credit
    - Caption: The public showroom page does not reveal private buyer accounts, prices, order volumes, sell-through or participating brands’ downstream systems.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Paris day 5, The showroom is a second runway; future test view.
 
 7. **rights boundary** — /assets/evidence/paris-day-5.svg
    - Crop: full diagram; preserve labels and footer credit
    - Caption: FHCM says it has operated SPHERE since January 2020 to support selected emerging brands.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Paris day 5, The showroom is a second runway; rights boundary view.
 
 8. **closing question** — /assets/media/paris-fashion-week.jpg
@@ -68,19 +68,19 @@ Protected invitations, films, backstage photography and organizer interfaces rem
 2. **rights boundary** — /assets/evidence/paris-day-5.svg
    - Crop: alternate detail crop; preserve labels and footer credit
    - Caption: For the 2026 womenswear session, FHCM identifies Palais de Tokyo, an invitation-only digital version and The New Black as its technology provider.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Paris day 5, The showroom is a second runway; mechanism view.
 
 3. **future test** — /assets/evidence/paris-day-5.svg
    - Crop: alternate wide crop; preserve labels and footer credit
    - Caption: FHCM says it has operated SPHERE since January 2020 to support selected emerging brands.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Paris day 5, The showroom is a second runway; operator view.
 
 4. **counterpoint** — /assets/evidence/paris-day-5.svg
    - Crop: alternate detail crop; preserve labels and footer credit
    - Caption: The public showroom page does not reveal private buyer accounts, prices, order volumes, sell-through or participating brands’ downstream systems.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Paris day 5, The showroom is a second runway; record view.
 
 5. **record** — /assets/media/paris-fashion-week.jpg
@@ -92,13 +92,13 @@ Protected invitations, films, backstage photography and organizer interfaces rem
 6. **operator** — /assets/evidence/paris-day-5.svg
    - Crop: alternate detail crop; preserve labels and footer credit
    - Caption: FHCM says it has operated SPHERE since January 2020 to support selected emerging brands.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Paris day 5, The showroom is a second runway; future test view.
 
 7. **mechanism** — /assets/evidence/paris-day-5.svg
    - Crop: alternate wide crop; preserve labels and footer credit
    - Caption: The public showroom page does not reveal private buyer accounts, prices, order volumes, sell-through or participating brands’ downstream systems.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Paris day 5, The showroom is a second runway; rights boundary view.
 
 8. **threshold** — /assets/media/paris-fashion-week.jpg
@@ -114,14 +114,14 @@ Protected invitations, films, backstage photography and organizer interfaces rem
   - Credit: Kooyuh · CC BY-SA 4.0
 - **12–24s** — Animate only line reveals and state changes in the original evidence diagram.
   - On screen: Now: For the 2026 womenswear session, FHCM identifies Palais de Tokyo, an invitation-only digital version and The New Black as its technology provider.
-  - Credit: Graphic © Rayven-Nikkita Collins; sources in claim ledger
+  - Credit: Graphic © RN Collins; sources in claim ledger
 - **24–36s** — Animate only line reveals and state changes in the original evidence diagram.
   - On screen: Next: The public showroom page does not reveal private buyer accounts, prices, order volumes, sell-through or participating brands’ downstream systems.
-  - Credit: Graphic © Rayven-Nikkita Collins; sources in claim ledger
+  - Credit: Graphic © RN Collins; sources in claim ledger
 
 ## Pinterest
 
-- Paris — The showroom is a second runway — /assets/evidence/paris-day-5.svg — Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+- Paris — The showroom is a second runway — /assets/evidence/paris-day-5.svg — Graphic: RN Collins; based on the package claim ledger
 - Backstage is infrastructure — /assets/media/paris-fashion-week.jpg — Kooyuh · CC BY-SA 4.0; city context only
 
 ## YouTube visual timeline

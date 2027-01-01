@@ -18,19 +18,19 @@ Protected invitations, films, backstage photography and organizer interfaces rem
 2. **mechanism** — /assets/evidence/milan-day-2.svg
    - Crop: detail crop 3; preserve labels and footer credit
    - Caption: The official calendar coordinates shows, presentations and digital events across Milan rather than specifying one permanent runway venue.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Milan day 2, The city becomes a sequence of rooms; mechanism view.
 
 3. **operator** — /assets/evidence/milan-day-2.svg
    - Crop: full diagram; preserve labels and footer credit
    - Caption: Room-level lighting, sound, power, accessibility and supplier specifications remain event-by-event reporting assignments.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Milan day 2, The city becomes a sequence of rooms; operator view.
 
 4. **record** — /assets/evidence/milan-day-2.svg
    - Crop: detail crop 2; preserve labels and footer credit
    - Caption: CNMI’s Fashion Hub uses Palazzo Giureconsulti as a meeting and presentation site for selected emerging designers.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Milan day 2, The city becomes a sequence of rooms; record view.
 
 5. **counterpoint** — /assets/media/milan-fashion-week.jpg
@@ -42,13 +42,13 @@ Protected invitations, films, backstage photography and organizer interfaces rem
 6. **future test** — /assets/evidence/milan-day-2.svg
    - Crop: detail crop 1; preserve labels and footer credit
    - Caption: Room-level lighting, sound, power, accessibility and supplier specifications remain event-by-event reporting assignments.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Milan day 2, The city becomes a sequence of rooms; future test view.
 
 7. **rights boundary** — /assets/evidence/milan-day-2.svg
    - Crop: full diagram; preserve labels and footer credit
    - Caption: CNMI’s Fashion Hub uses Palazzo Giureconsulti as a meeting and presentation site for selected emerging designers.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Milan day 2, The city becomes a sequence of rooms; rights boundary view.
 
 8. **closing question** — /assets/media/milan-fashion-week.jpg
@@ -68,19 +68,19 @@ Protected invitations, films, backstage photography and organizer interfaces rem
 2. **rights boundary** — /assets/evidence/milan-day-2.svg
    - Crop: alternate detail crop; preserve labels and footer credit
    - Caption: The official calendar coordinates shows, presentations and digital events across Milan rather than specifying one permanent runway venue.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Milan day 2, The city becomes a sequence of rooms; mechanism view.
 
 3. **future test** — /assets/evidence/milan-day-2.svg
    - Crop: alternate wide crop; preserve labels and footer credit
    - Caption: CNMI’s Fashion Hub uses Palazzo Giureconsulti as a meeting and presentation site for selected emerging designers.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Milan day 2, The city becomes a sequence of rooms; operator view.
 
 4. **counterpoint** — /assets/evidence/milan-day-2.svg
    - Crop: alternate detail crop; preserve labels and footer credit
    - Caption: Room-level lighting, sound, power, accessibility and supplier specifications remain event-by-event reporting assignments.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Milan day 2, The city becomes a sequence of rooms; record view.
 
 5. **record** — /assets/media/milan-fashion-week.jpg
@@ -92,13 +92,13 @@ Protected invitations, films, backstage photography and organizer interfaces rem
 6. **operator** — /assets/evidence/milan-day-2.svg
    - Crop: alternate detail crop; preserve labels and footer credit
    - Caption: CNMI’s Fashion Hub uses Palazzo Giureconsulti as a meeting and presentation site for selected emerging designers.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Milan day 2, The city becomes a sequence of rooms; future test view.
 
 7. **mechanism** — /assets/evidence/milan-day-2.svg
    - Crop: alternate wide crop; preserve labels and footer credit
    - Caption: Room-level lighting, sound, power, accessibility and supplier specifications remain event-by-event reporting assignments.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Milan day 2, The city becomes a sequence of rooms; rights boundary view.
 
 8. **threshold** — /assets/media/milan-fashion-week.jpg
@@ -114,14 +114,14 @@ Protected invitations, films, backstage photography and organizer interfaces rem
   - Credit: br1dotcom · CC BY-SA 2.0
 - **12–24s** — Animate only line reveals and state changes in the original evidence diagram.
   - On screen: Now: The official calendar coordinates shows, presentations and digital events across Milan rather than specifying one permanent runway venue.
-  - Credit: Graphic © Rayven-Nikkita Collins; sources in claim ledger
+  - Credit: Graphic © RN Collins; sources in claim ledger
 - **24–36s** — Animate only line reveals and state changes in the original evidence diagram.
   - On screen: Next: Room-level lighting, sound, power, accessibility and supplier specifications remain event-by-event reporting assignments.
-  - Credit: Graphic © Rayven-Nikkita Collins; sources in claim ledger
+  - Credit: Graphic © RN Collins; sources in claim ledger
 
 ## Pinterest
 
-- Milan — The city becomes a sequence of rooms — /assets/evidence/milan-day-2.svg — Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+- Milan — The city becomes a sequence of rooms — /assets/evidence/milan-day-2.svg — Graphic: RN Collins; based on the package claim ledger
 - Stage is infrastructure — /assets/media/milan-fashion-week.jpg — br1dotcom · CC BY-SA 2.0; city context only
 
 ## YouTube visual timeline

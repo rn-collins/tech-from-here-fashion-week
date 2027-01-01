@@ -1,6 +1,6 @@
 # TFH-PA-D6 — The garment becomes an address
 
-**Author:** Rayven-Nikkita Collins  
+**Author:** RN Collins  
 **Version:** 3.0 finished written edition  
 **Checked:** 2026-09-09  
 **Package state:** written, graphic, interactive and editable source deliverables complete; recording and third-party participation are separate human-production stages

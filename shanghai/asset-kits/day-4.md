@@ -18,19 +18,19 @@ Protected invitations, films, backstage photography and organizer interfaces rem
 2. **mechanism** — /assets/evidence/shanghai-day-4.svg
    - Crop: detail crop 3; preserve labels and footer credit
    - Caption: Tmall’s commerce infrastructure joined presentation and transaction, but the company account is not independent proof of audience quality, neutrality or long-term preservation.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Shanghai day 4, The runway moves through the cloud; mechanism view.
 
 3. **operator** — /assets/evidence/shanghai-day-4.svg
    - Crop: full diagram; preserve labels and footer credit
    - Caption: No permanent future cloud, streaming or commerce supplier stack is inferred from the 2020 partnership.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Shanghai day 4, The runway moves through the cloud; operator view.
 
 4. **record** — /assets/evidence/shanghai-day-4.svg
    - Crop: detail crop 2; preserve labels and footer credit
    - Caption: Alibaba’s first-party record says the March 2020 edition moved online through Tmall as a response to COVID-19, with livestreamed presentations and commercial features.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Shanghai day 4, The runway moves through the cloud; record view.
 
 5. **counterpoint** — /assets/media/shanghai-fashion-week.jpg
@@ -42,13 +42,13 @@ Protected invitations, films, backstage photography and organizer interfaces rem
 6. **future test** — /assets/evidence/shanghai-day-4.svg
    - Crop: detail crop 1; preserve labels and footer credit
    - Caption: No permanent future cloud, streaming or commerce supplier stack is inferred from the 2020 partnership.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Shanghai day 4, The runway moves through the cloud; future test view.
 
 7. **rights boundary** — /assets/evidence/shanghai-day-4.svg
    - Crop: full diagram; preserve labels and footer credit
    - Caption: Alibaba’s first-party record says the March 2020 edition moved online through Tmall as a response to COVID-19, with livestreamed presentations and commercial features.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Shanghai day 4, The runway moves through the cloud; rights boundary view.
 
 8. **closing question** — /assets/media/shanghai-fashion-week.jpg
@@ -68,19 +68,19 @@ Protected invitations, films, backstage photography and organizer interfaces rem
 2. **rights boundary** — /assets/evidence/shanghai-day-4.svg
    - Crop: alternate detail crop; preserve labels and footer credit
    - Caption: Tmall’s commerce infrastructure joined presentation and transaction, but the company account is not independent proof of audience quality, neutrality or long-term preservation.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Shanghai day 4, The runway moves through the cloud; mechanism view.
 
 3. **future test** — /assets/evidence/shanghai-day-4.svg
    - Crop: alternate wide crop; preserve labels and footer credit
    - Caption: Alibaba’s first-party record says the March 2020 edition moved online through Tmall as a response to COVID-19, with livestreamed presentations and commercial features.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Shanghai day 4, The runway moves through the cloud; operator view.
 
 4. **counterpoint** — /assets/evidence/shanghai-day-4.svg
    - Crop: alternate detail crop; preserve labels and footer credit
    - Caption: No permanent future cloud, streaming or commerce supplier stack is inferred from the 2020 partnership.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Shanghai day 4, The runway moves through the cloud; record view.
 
 5. **record** — /assets/media/shanghai-fashion-week.jpg
@@ -92,13 +92,13 @@ Protected invitations, films, backstage photography and organizer interfaces rem
 6. **operator** — /assets/evidence/shanghai-day-4.svg
    - Crop: alternate detail crop; preserve labels and footer credit
    - Caption: Alibaba’s first-party record says the March 2020 edition moved online through Tmall as a response to COVID-19, with livestreamed presentations and commercial features.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Shanghai day 4, The runway moves through the cloud; future test view.
 
 7. **mechanism** — /assets/evidence/shanghai-day-4.svg
    - Crop: alternate wide crop; preserve labels and footer credit
    - Caption: No permanent future cloud, streaming or commerce supplier stack is inferred from the 2020 partnership.
-   - Credit: Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+   - Credit: Graphic: RN Collins; based on the package claim ledger
    - Alt: Original evidence diagram for Shanghai day 4, The runway moves through the cloud; rights boundary view.
 
 8. **threshold** — /assets/media/shanghai-fashion-week.jpg
@@ -114,14 +114,14 @@ Protected invitations, films, backstage photography and organizer interfaces rem
   - Credit: 406618197yang · CC BY 4.0
 - **12–24s** — Animate only line reveals and state changes in the original evidence diagram.
   - On screen: Now: Tmall’s commerce infrastructure joined presentation and transaction, but the company account is not independent proof of audience quality, neutrality or long-term preservation.
-  - Credit: Graphic © Rayven-Nikkita Collins; sources in claim ledger
+  - Credit: Graphic © RN Collins; sources in claim ledger
 - **24–36s** — Animate only line reveals and state changes in the original evidence diagram.
   - On screen: Next: No permanent future cloud, streaming or commerce supplier stack is inferred from the 2020 partnership.
-  - Credit: Graphic © Rayven-Nikkita Collins; sources in claim ledger
+  - Credit: Graphic © RN Collins; sources in claim ledger
 
 ## Pinterest
 
-- Shanghai — The runway moves through the cloud — /assets/evidence/shanghai-day-4.svg — Graphic: Rayven-Nikkita Collins; based on the package claim ledger
+- Shanghai — The runway moves through the cloud — /assets/evidence/shanghai-day-4.svg — Graphic: RN Collins; based on the package claim ledger
 - Circulation is infrastructure — /assets/media/shanghai-fashion-week.jpg — 406618197yang · CC BY 4.0; city context only
 
 ## YouTube visual timeline
